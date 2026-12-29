@@ -1,0 +1,1133 @@
+{
+  "metadata": {
+    "siteTitle": "MOH RIZKY NUR FADIL | Portofolio Engineering",
+    "siteDescription": "MOH RIZKY NUR FADIL (MRNF) - Network & Infrastructure Engineer | DevOps Enthusiast. Membangun Jaringan. Mengotomatisasi Infrastruktur. Merancang Solusi.",
+    "siteName": "MRNF — Portofolio Engineering",
+    "shortBio": "Saya membangun, mengelola, dan melakukan troubleshooting infrastruktur jaringan sambil mengembangkan solusi teknis serta mendalami Linux, DevOps, otomatisasi, dan rekayasa infrastruktur modern.",
+    "pages": {
+      "about": {
+        "title": "Tentang | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Perjalanan rekayasa, pendidikan SMK TKJ, pengalaman operasional lapangan ISP, dan filosofi infrastruktur."
+      },
+      "experience": {
+        "title": "Pengalaman Kerja | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Riwayat operasional lapangan di industri ISP, troubleshooting pelanggan, dan diagnostik infrastruktur jaringan."
+      },
+      "projects": {
+        "title": "Proyek Engineering | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Katalog proyek perangkat lunak infrastruktur jaringan, ekosistem MikroTik, pemetaan GIS FTTH, dan sistem manajemen aset."
+      },
+      "skills": {
+        "title": "Matriks Keahlian Teknis | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Kompetensi inti di bidang Computer Networking, MikroTik RouterOS, Linux System Administration, Proxmox VE, Docker, dan DevOps."
+      },
+      "homelab": {
+        "title": "Homelab & Node Jaringan | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Topologi interaktif homelab, arsitektur segmentasi VLAN 802.1Q, inspektor node, dan runbook operasional."
+      },
+      "certifications": {
+        "title": "Sertifikasi & Kredensial | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Daftar kredensial teknis terverifikasi dan jalur sertifikasi profesional yang sedang dipersiapkan."
+      },
+      "contact": {
+        "title": "Kontak | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Hubungi MOH RIZKY NUR FADIL untuk kolaborasi rekayasa jaringan, infrastruktur ISP, atau peluang teknis."
+      },
+      "resume": {
+        "title": "Curriculum Vitae & Resume | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Ringkasan profil engineering, pengalaman operasional ISP, proyek, dan kompetensi teknis siap cetak PDF."
+      }
+    }
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "experience": "Pengalaman",
+    "projects": "Proyek",
+    "skills": "Keahlian",
+    "homelab": "Homelab",
+    "certifications": "Sertifikasi",
+    "contact": "Kontak",
+    "resume": "Resume",
+    "liveLab": "Lab Aktif",
+    "letsConnect": "Mari Terhubung",
+    "engineering": "Engineering",
+    "telemetryActive": "Telemetri Aktif",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "toggleTheme": "Ubah tema"
+  },
+  "footer": {
+    "homelabStatus": "Homelab & Node Routing:",
+    "online": "Online",
+    "architecture": "Arsitektur",
+    "technicalExploration": "Eksplorasi Teknis",
+    "proxmoxLab": "Lab Proxmox & MikroTik",
+    "networkSystems": "Sistem Jaringan",
+    "engineeringCv": "CV Engineering",
+    "credentials": "Kredensial"
+  },
+  "hero": {
+    "statusText": "Infrastruktur • Operasi Jaringan Aktif",
+    "greeting": "Halo, saya Rizky.",
+    "roleTitle": "Network & Infrastructure Engineer",
+    "roleSubtitle": "DevOps Enthusiast",
+    "supportingText": "Membangun jaringan yang andal, mengelola infrastruktur, dan mengembangkan solusi teknis melalui eksplorasi rekayasa berkelanjutan.",
+    "exploreProjects": "Jelajahi Proyek Saya",
+    "letsConnect": "Mari Terhubung",
+    "downloadCv": "Unduh CV",
+    "metrics": {
+      "specialization": {
+        "label": "Spesialisasi",
+        "value": "ISP & NetOps",
+        "description": "Troubleshooting jaringan residensial & mitra"
+      },
+      "homelab": {
+        "label": "Homelab",
+        "value": "Proxmox + MikroTik",
+        "description": "Virtualisasi, container, dan lab routing"
+      },
+      "targetFocus": {
+        "label": "Fokus Utama",
+        "value": "DevOps & SRE",
+        "description": "Otomatisasi, monitoring, dan sistem Linux"
+      }
+    },
+    "card": {
+      "verifiedIdentity": "Identitas Terverifikasi",
+      "brandRole": "Jaringan & Infrastruktur",
+      "online": "ONLINE",
+      "checkingUplinks": "> memeriksa uplink fisik...",
+      "uplink1": "✓ ether1: 1000M Full-Duplex (OK)",
+      "uplink2": "✓ vlan10: Gateway Proxmox OK",
+      "statusPrefix": "• status:",
+      "statusText": "Operasional & Mengeksplorasi Teknologi Baru",
+      "routerLabel": "ROUTER",
+      "hypervisorLabel": "HYPERVISOR",
+      "containersLabel": "CONTAINER",
+      "allNominal": "SEMUA SISTEM NOMINAL"
+    },
+    "liveLab": "Laboratorium Engineering Langsung",
+    "activeTelemetry": "Telemetri Aktif & Infrastruktur Jaringan",
+    "topology": {
+      "title": "Lab Topologi Jaringan Interaktif",
+      "simulating": "Mensimulasikan Trafik...",
+      "injectBurst": "Injeksi Burst Paket",
+      "statusLabel": "STATUS:",
+      "nodes": {
+        "isp": { "name": "ISP Gateway", "role": "Uplink Transit" },
+        "router": { "name": "MikroTik RB750Gr3", "role": "Gateway Inti & NAT" },
+        "server": { "name": "Node Proxmox VE", "role": "Hypervisor & VM" },
+        "docker": { "name": "Docker Engine", "role": "Microservice Aplikasi" },
+        "clients": { "name": "VLAN 20 Hotspot", "role": "Pool Pelanggan" }
+      }
+    },
+    "terminal": {
+      "copyCommand": "Salin perintah",
+      "copied": "Disalin"
+    }
+  },
+  "about": {
+    "badge": "Perjalanan Engineering • Latar Belakang",
+    "title": "Tentang Rizky",
+    "subtitle": "Perjalanan rekayasa saya dimulai dari jaringan komputer dan pengalaman langsung di industri ISP. Melalui troubleshooting praktis, pembelajaran mandiri, dan pembangunan proyek teknis, saya terus mengasah keahlian di infrastruktur jaringan, sistem Linux, DevOps, dan otomatisasi.",
+    "educationTitle": "Pendidikan Dasar & Pengalaman Lapangan ISP",
+    "educationP1": "Lulus dari SMK jurusan TKJ (Teknik Komputer dan Jaringan) angkatan 2024, saya membangun fondasi teknis yang kuat dalam model referensi OSI, subnetting IP, switching, dan arsitektur routing.",
+    "educationP2": "Melanjutkan langsung ke lapangan ISP, saya menangani jaringan pelanggan residensial dan mitra. Pekerjaan praktis ini menuntut diagnosis koneksi fiber fisik, pengujian redaman optik, verifikasi perangkat ONU/ONT, troubleshooting interferensi Wi-Fi, serta isolasi gangguan routing gateway secara real-time.",
+    "philosophyTitle": "Filosofi Engineering & Arah Masa Depan",
+    "philosophyQuote": "\"Jangan sekadar mengonfigurasi—pahami aliran paketnya. Jangan sekadar memperbaiki gangguan—bangun observabilitas dan telemetri agar masalah yang sama tidak terulang tanpa terdeteksi.\"",
+    "philosophyP2": "Komitmen berkelanjutan saya adalah berkembang menjadi Network & Infrastructure Engineer / DevOps Practitioner profesional. Untuk mencapainya, saya aktif mengelola homelab eksploratif berbasis Proxmox VE, MikroTik RouterOS, dan microservice Docker sambil membangun solusi perangkat lunak seperti FIBERNEX dan PLOSOK WIFI.",
+    "tenetsLabel": "Pilar Utama Engineering",
+    "pillars": [
+      {
+        "title": "Troubleshooting Langsung di Lapangan",
+        "description": "Pengalaman nyata menangani gangguan jaringan residensial dan mitra, pengkabelan layer fisik, serta permasalahan router pelanggan di lingkungan ISP produksi."
+      },
+      {
+        "title": "Infrastruktur & Sistem",
+        "description": "Mengonfigurasi gateway MikroTik RouterOS, mengelola virtualisasi bare-metal Proxmox, serta men-deploy layanan berbasis container di Ubuntu Server."
+      },
+      {
+        "title": "DevOps & Otomatisasi",
+        "description": "Merancang skrip watchdog Python dan Bash, mengotomatisasi notifikasi Telegram, serta mendalami pipeline CI/CD untuk menyederhanakan operasional teknis."
+      },
+      {
+        "title": "Pembelajaran Mandiri Berkelanjutan",
+        "description": "Membangun prototipe lab praktis dan aplikasi perangkat lunak untuk memecahkan kendala operasional nyata, mulai dari GIS FTTH hingga manajemen hotspot."
+      }
+    ]
+  },
+  "experience": {
+    "badge": "Riwayat Karier Profesional",
+    "title": "Pengalaman Kerja",
+    "subtitle": "Peran teknis langsung di industri ISP dan jaringan komputer, berfokus pada troubleshooting pelanggan, diagnostik infrastruktur, dan operasional lapangan.",
+    "authenticityTitle": "Catatan Autentisitas:",
+    "authenticityDesc": "Hanya pengalaman kerja profesional terverifikasi yang tercantum di sini. Proyek perangkat lunak mandiri, lab homelab, dan inisiatif pribadi dikategorikan terpisah pada bagian Proyek dan Homelab.",
+    "verifiedFieldWork": "KERJA LAPANGAN TERVERIFIKASI",
+    "fieldOperationsTag": "[Operasional Lapangan ISP]",
+    "responsibilitiesTitle": "Tanggung Jawab & Operasional Terdokumentasi",
+    "technologiesTitle": "Teknologi & Protokol yang Digunakan",
+    "items": {
+      "exp-isp-field": {
+        "position": "Network & Field Operations Support",
+        "company": "ISP Partner & Residential Operations",
+        "industry": "ISP / Jaringan Komputer",
+        "location": "Indonesia",
+        "period": "2024 — Sekarang",
+        "responsibilities": [
+          "Mendiagnosis dan menyelesaikan gangguan konektivitas pelanggan residensial serta penurunan performa Wi-Fi.",
+          "Menyelidiki dan menyelesaikan insiden jaringan mitra serta permasalahan kualitas link.",
+          "Melakukan inspeksi physical layer di lokasi, pengecekan daya optik (OPM), dan terminasi Ethernet.",
+          "Mengonfigurasi perangkat pelanggan (CPE router, ONU, access point) serta pengalamatan IP statis maupun DHCP.",
+          "Berkolaborasi dengan tim operasional jaringan upstream untuk mengisolasi gangguan routing, gateway, dan akses layanan."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "badge": "Kompetensi Teknis • Perangkat Kerja",
+    "title": "Matriks Keahlian Teknis",
+    "subtitle": "Disiplin ilmu rekayasa inti yang berakar pada operasional lapangan praktis, virtualisasi homelab, dan pengembangan perangkat lunak. Dikategorikan secara objektif tanpa persentase buatan.",
+    "allDisciplines": "Semua Disiplin",
+    "coreCompetencies": "kompetensi inti",
+    "categories": {
+      "networking": {
+        "name": "Networking & ISP",
+        "tagline": "Protokol inti, switching perangkat keras, routing, dan troubleshooting pelanggan.",
+        "skills": {
+          "TCP/IP & OSI Model": "Pengalamatan L2/L3, enkapsulasi paket, dan analisis protokol.",
+          "Subnetting & IP Planning": "IPv4 VLSM, perancangan CIDR, dan alokasi subnet.",
+          "Routing & Switching": "Static routing, default gateway, VLAN tagging (802.1Q), dan trunking.",
+          "DHCP & DNS Services": "Pool DHCP, reservasi lease, dan konfigurasi server DNS.",
+          "MikroTik RouterOS": "Konfigurasi RB750Gr3 & RB941, filter firewall, NAT, dan CLI Winbox.",
+          "Hotspot & Vouchers": "Pengaturan captive portal, profil pengguna, dan pembatasan bandwidth.",
+          "Network Troubleshooting": "Isolasi gangguan link, diagnosis interferensi Wi-Fi, dan pelacakan packet loss.",
+          "FTTH Fundamentals": "Prinsip GPON, OLT, ODC, ODP optical splitter, dan pengkabelan drop-fiber."
+        }
+      },
+      "sysadmin": {
+        "name": "Administrasi Sistem",
+        "tagline": "Sistem operasi, virtualisasi, container, dan operasional server.",
+        "skills": {
+          "Linux (Ubuntu Server)": "Operasi CLI, hak akses pengguna, manajemen layanan systemd, dan cron job.",
+          "SSH Remote Administration": "Autentikasi kunci publik/privat, port forwarding, dan tunnel aman.",
+          "Bash Shell Scripting": "Skrip otomatisasi untuk backup, rotasi log, dan diagnostik server.",
+          "Proxmox VE Virtualization": "Manajemen hypervisor bare-metal, mesin virtual KVM, dan container LXC.",
+          "Docker Containers": "Deployment aplikasi terkontainerisasi, volume, dan konfigurasi jaringan bridge.",
+          "System Telemetry & Health": "Pemantauan proses (top, htop), disk I/O, dan inspeksi syslog."
+        }
+      },
+      "devops": {
+        "name": "DevOps & Otomatisasi",
+        "tagline": "Otomatisasi infrastruktur, kontrol versi, dan pemantauan operasional.",
+        "skills": {
+          "Docker Compose": "Orkestrasi multi-container, konfigurasi environment, dan kebijakan restart layanan.",
+          "Git & GitHub": "Branching, commit, pull request, dan manajemen repositori Git.",
+          "CI/CD Fundamentals": "Linting otomatis, build, dan alur kerja pipeline dasar.",
+          "Infrastructure Monitoring": "Otomatisasi watchdog, skrip health check, dan peringatan insiden via Telegram."
+        }
+      },
+      "programming": {
+        "name": "Pemrograman & Web",
+        "tagline": "Backend API, utilitas jaringan, dan antarmuka web modern.",
+        "skills": {
+          "Python": "Pemindai jaringan, pemrograman socket, otomatisasi skrip, dan klien API.",
+          "FastAPI & Flask": "RESTful web API, serialisasi JSON, dan integrasi background task.",
+          "TypeScript / JavaScript": "Strong typing, pemrograman asinkron, dan paradigma ES6+ modern.",
+          "React & Next.js": "Arsitektur berbasis komponen, App Router, SSR, dan styling responsif.",
+          "Tailwind CSS": "Design token utility-first, mode gelap, tata letak responsif, dan glassmorphism."
+        }
+      },
+      "security": {
+        "name": "Keamanan Jaringan",
+        "tagline": "Firewall, kontrol perimeter, dan kebersihan keamanan.",
+        "skills": {
+          "Firewall Configuration": "Filter rule (Input/Forward/Output), aturan drop, dan stateful inspection.",
+          "NAT & Port Forwarding": "Source NAT (Masquerade) dan Destination NAT untuk publikasi layanan.",
+          "Access Control & Hardening": "Pembatasan port layanan, mitigasi brute-force, dan daftar alamat blokir."
+        }
+      }
+    }
+  },
+  "projects": {
+    "badge": "Portofolio Teknis • Proyek",
+    "title": "Etalase Proyek Engineering",
+    "subtitle": "Perangkat lunak infrastruktur jaringan praktis, ekosistem manajemen MikroTik, dan watchdog pemantauan. Membedakan secara jelas sistem yang sudah berjalan dari kapabilitas yang sedang dikembangkan maupun direncanakan.",
+    "filterAll": "Semua Proyek",
+    "filterFeatured": "Proyek Unggulan",
+    "filterNetwork": "Jaringan & ISP",
+    "filterDevops": "DevOps & Telemetri",
+    "archFeatures": "Arsitektur & Fitur:",
+    "phase": "Fase:",
+    "exploreCaseStudy": "Lihat Studi Kasus",
+    "statuses": {
+      "In Development": "Dalam Pengembangan",
+      "Ongoing Development": "Pengembangan Berkelanjutan",
+      "Prototype / Learning": "Prototipe / Eksplorasi",
+      "Planning / Development": "Perencanaan / Pengembangan"
+    },
+    "items": {
+      "fibernex": {
+        "name": "FIBERNEX — Platform Intelijen FTTH",
+        "category": "Network Engineering / GIS / Infrastruktur ISP",
+        "tagline": "Pemetaan infrastruktur fiber optik dan manajemen GIS untuk operasional ISP berskala besar.",
+        "description": "Sistem pemetaan jaringan fiber optik khusus untuk implementasi ISP nasional dan regional. Menyediakan intelijen topologi mendetail dari OLT pusat, jalur backbone, distribusi, joint closure, hingga ODP pelanggan dengan sinkronisasi KMZ/KML.",
+        "highlights": [
+          "Pemetaan rute fiber skala nasional & regional dengan basemap satelit.",
+          "Struktur hierarki terintegrasi untuk OLT, ODF, ODC, dan ODP.",
+          "Parsing struktur Google Earth Pro / KMZ serta sinkronisasi dashboard.",
+          "Visualisasi tube optik, core, splicing, dan pelacakan jalur fiber."
+        ]
+      },
+      "plosok-wifi": {
+        "name": "PLOSOK WIFI — Ekosistem Manajemen Jaringan",
+        "category": "Jaringan / Operasional ISP / Infrastruktur",
+        "tagline": "Ekosistem manajemen voucher hotspot dan infrastruktur berbasis MikroTik.",
+        "description": "Platform manajemen jaringan komprehensif yang dibangun di atas perangkat keras MikroTik RouterOS nyata (RB750Gr3 & RB941-2nD). Mengoordinasikan pembuatan voucher hotspot, manajemen antrean pengguna, isolasi jaringan multi-segmen, dan telemetri bot Telegram otomatis.",
+        "highlights": [
+          "Integrasi langsung RouterOS API untuk siklus hidup voucher hotspot dinamis.",
+          "Kontrol antrean bandwidth (Simple Queues & Queue Tree) untuk distribusi trafik yang adil.",
+          "Arsitektur VLAN tersegmentasi yang memisahkan manajemen, hotspot, dan infrastruktur lokal.",
+          "Notifikasi kesehatan sistem dan penagihan otomatis melalui webhook Telegram."
+        ]
+      },
+      "jin-ifrit": {
+        "name": "JIN IFRIT — Watchdog Infrastruktur & Telemetri",
+        "category": "DevOps / Linux / Pemantauan Infrastruktur",
+        "tagline": "Daemon pemantauan dan watchdog otomatis untuk mengawasi node homelab.",
+        "description": "Layanan telemetri dan watchdog otomatis yang dibangun untuk menjaga keandalan tinggi pada hypervisor bare-metal Proxmox VE, VM Ubuntu Server, container Docker, dan gateway MikroTik. Memicu peringatan proaktif serta pemulihan otomatis saat terjadi kegagalan.",
+        "highlights": [
+          "Polling node terjadwal dan pemeriksaan liveness layanan di seluruh infrastruktur Linux.",
+          "Pengumpulan metrik hypervisor (CPU, Memori, Storage, status VM) melalui Proxmox API.",
+          "Skrip watchdog auto-restart container Docker dan deteksi anomali.",
+          "Sistem peringatan ringan tanpa beban stack pemantauan enterprise yang berat."
+        ]
+      },
+      "netmonitor": {
+        "name": "NetMonitor — Penemuan & Pemindai Jaringan",
+        "category": "Jaringan / Python / Pembelajaran",
+        "tagline": "Pemindai jaringan ringan dan dashboard penemuan IP yang dikembangkan di Termux.",
+        "description": "Proyek eksplorasi pembelajaran yang dibangun langsung di lingkungan pengembangan Android Termux. Menggabungkan socket scanning Python, penemuan jaringan Nmap, dan UI web ringan untuk memeriksa host subnet aktif, port terbuka, serta status perangkat.",
+        "highlights": [
+          "Penyisiran IP subnet dan penemuan tabel ARP.",
+          "Pemindaian port untuk layanan umum (SSH, HTTP, DNS, Winbox).",
+          "Pencatatan log JSON lokal untuk riwayat pemindaian dan perubahan berstempel waktu.",
+          "Proof-of-concept lingkungan pengembangan mobile-first."
+        ]
+      },
+      "samba-asset": {
+        "name": "SAMBA-ASSET — Sistem Manajemen Aset Enterprise",
+        "category": "Pengembangan Web / Aplikasi Enterprise / Manajemen Aset",
+        "tagline": "Platform manajemen aset berbasis web untuk memantau, melacak, dan mengaudit infrastruktur jaringan nasional.",
+        "description": "Aplikasi web enterprise full-stack dan PWA yang dirancang untuk melacak, mengaudit, dan mengelola aset perangkat keras jaringan di seluruh cabang regional, POP, dan lokasi mitra bertingkat. Dibangun dengan backend Go (Golang) Gin, frontend React 18 Vite, PostgreSQL 16, dan pemindai QR kamera terintegrasi.",
+        "highlights": [
+          "Hierarki 3 tingkat: Cabang Regional -> Site / Mitra -> Perangkat Keras & Nomor Seri.",
+          "Pemindai kode QR kamera smartphone terintegrasi (Html5-QRCode) untuk audit lapangan real-time.",
+          "Parsing batch Multi-Serial Number dan penghitungan jumlah unit otomatis.",
+          "Impor massal CSV/Excel cerdas dengan deteksi otomatis kolom header.",
+          "Pencatatan riwayat audit delta (Old Value -> New Value) dan kontrol akses berbasis peran (RBAC)."
+        ]
+      },
+      "wms-pusat": {
+        "name": "WMS PUSAT — Sistem Manajemen Gudang",
+        "category": "Aplikasi Web / Sistem Inventaris",
+        "tagline": "Inisiatif manajemen gudang yang dirancang untuk pergerakan dan pelacakan inventaris.",
+        "description": "Inisiatif arsitektur yang dirancang untuk operasional inventaris, pelacakan stok, dan alur kerja gudang terstruktur dengan dukungan pemindaian barcode/QR serta kontrol akses berbasis peran.",
+        "highlights": [
+          "Pelacakan inventaris dengan klasifikasi SKU, kategori, dan rak penyimpanan.",
+          "Desain identifikasi barcode & kode QR untuk check-in/out stok yang cepat.",
+          "Izin akses berbasis peran (Manajer, Staf, Auditor)."
+        ]
+      }
+    }
+  },
+  "caseStudy": {
+    "home": "Beranda",
+    "projects": "Proyek",
+    "backToProjects": "Kembali ke Etalase Proyek",
+    "timeline": "LINIMASA",
+    "role": "PERAN",
+    "environment": "LINGKUNGAN",
+    "integrity": "INTEGRITAS",
+    "verifiedCaseStudy": "Studi Kasus Terverifikasi",
+    "deploymentStatuses": {
+      "Private Internal Lab": "Lab Internal Privat",
+      "Local Testbed": "Testbed Lokal",
+      "Under Active Development": "Dalam Pengembangan Aktif",
+      "Architectural Design": "Desain Arsitektur"
+    },
+    "sec1Title": "1. Ringkasan Eksekutif",
+    "problemLabel": "Masalah Operasional & Konteks Bisnis",
+    "sec2Title": "2. Permasalahan Engineering",
+    "directImpacts": "Dampak Operasional Langsung:",
+    "sec3Title": "3. Kebutuhan & Batasan Engineering",
+    "functionalReq": "Kebutuhan Fungsional",
+    "technicalConstraints": "Batasan Teknis",
+    "sec4Title": "4. Arsitektur Sistem",
+    "archSpecLabel": "Arsitektur Teknis & Alur Data",
+    "statusVerifiedSpec": "STATUS: SPESIFIKASI TERVERIFIKASI",
+    "layerPrefix": "LAPISAN",
+    "sec5Title": "5. Keputusan Arsitektur & Teknologi",
+    "decisionDomain": "Domain Keputusan:",
+    "selected": "Dipilih:",
+    "rationale": "Alasan Teknis:",
+    "alternativesConsidered": "Alternatif yang Dipertimbangkan:",
+    "sec6Title": "6. Detail Implementasi & Artefak",
+    "codeArtifactLabel": "Kode Implementasi & Artefak Konfigurasi",
+    "engineeringContext": "Konteks Engineering:",
+    "copySnippet": "Salin kode",
+    "copied": "Disalin",
+    "challengesLabel": "Tantangan Engineering • Diagnosis Insiden",
+    "sec7Title": "7. Pendalaman Troubleshooting",
+    "challengePrefix": "Tantangan:",
+    "investigationRootCause": "INVESTIGASI & AKAR MASALAH",
+    "engineeredSolution": "SOLUSI REKAYASA & VALIDASI",
+    "sec8Title": "8. Hasil Terverifikasi & Batasan Jujur",
+    "verifiedOutcomes": "Hasil Terverifikasi",
+    "knownLimitations": "Batasan yang Diketahui",
+    "lessonsLearned": "Pelajaran yang Dipetik",
+    "futureRoadmap": "Peta Jalan Pengembangan Masa Depan",
+    "visualLabel": "Artefak Sistem Terverifikasi & Presentasi Visual",
+    "visualTitle": "Antarmuka Sistem & Aset Visual Terverifikasi",
+    "relatedTitle": "Inisiatif Engineering Terkait",
+    "viewCaseStudy": "Lihat Studi Kasus"
+  },
+  "caseStudiesData": {
+    "fibernex": {
+      "title": "FIBERNEX",
+      "subtitle": "Platform Intelijen Jaringan FTTH & Infrastruktur GIS",
+      "category": "Network Engineering / GIS / Infrastruktur ISP",
+      "timeline": "2024 — Berkelanjutan",
+      "role": "Arsitek Sistem & Network Infrastructure Engineer",
+      "overview": "FIBERNEX adalah platform pemetaan dan intelijen jaringan fiber optik kelas enterprise yang dirancang untuk menghilangkan titik buta operasional pada infrastruktur ISP regional maupun nasional. Platform ini memetakan seluruh siklus distribusi optik—mulai dari Optical Line Terminal (OLT) dan Optical Distribution Frame (ODF) di Central Office, kabel feeder, Optical Distribution Cabinet (ODC), jalur distribusi, joint closure, hingga Optical Distribution Point (ODP) dan kabel drop pelanggan—dengan sinkronisasi spasial KMZ/KML dua arah.",
+      "problem": {
+        "statement": "Operasional ISP tradisional sering bergantung pada file Google Earth KMZ statis yang tersebar, skema AutoCAD tanpa versi, atau spreadsheet manual. Ketika terjadi kabel putus atau degradasi optik, tim lapangan menghabiskan waktu berjam-jam mencocokkan splitter dan warna tube secara manual daripada langsung melacak koordinat putusnya kabel.",
+        "background": "Pada jaringan FTTH yang berkembang pesat, ratusan kilometer kabel udara maupun tanam ditambahkan setiap bulan. Tanpa basis data spasial terpusat, melacak port splitter ODC mana yang terhubung ke drop pelanggan tertentu menjadi semakin rawan kesalahan dan menyebabkan MTTR (Mean Time to Resolution) yang tinggi.",
+        "impact": [
+          "Waktu pemulihan layanan yang lama saat insiden kabel putus (rata-rata MTTR 3+ jam).",
+          "Perkiraan kapasitas yang tidak akurat sehingga memicu port ODP penuh atau tidak terpakai.",
+          "Hilangnya pengetahuan infrastruktur jaringan saat diagram penyambungan lapangan hilang."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Visualisasi topologi hierarkis: OLT -> ODF -> Feeder -> ODC -> Distribusi -> Joint Closure -> ODP.",
+          "Manajemen kode warna core dan tube optik (standar 12 warna TIA/EIA-598).",
+          "Parser Google Earth KMZ / KML dua arah dengan normalisasi layer.",
+          "Peta GIS interaktif dengan citra satelit dan vektor jalan."
+        ],
+        "constraints": [
+          "Harus mendukung kapabilitas peta dasar offline/ter-cache untuk area lapangan dengan konektivitas rendah.",
+          "Pemisahan ketat antara modul yang sudah diimplementasikan dan fitur analitik yang masih direncanakan."
+        ]
+      },
+      "architecture": {
+        "description": "FIBERNEX menggunakan arsitektur client-server terpisah. Frontend memanfaatkan MapLibre GL untuk rendering spasial terakselerasi GPU. Backend menjalankan FastAPI pada Python dengan PostGIS yang menangani komputasi geospasial serta Redis untuk caching geometri rute panas.",
+        "layers": [
+          {
+            "name": "Lapisan Presentasi",
+            "description": "Antarmuka peta Next.js 15 & MapLibre GL dengan manajemen layer kustom dan pelacakan core optik."
+          },
+          {
+            "name": "Lapisan Aplikasi API",
+            "description": "FastAPI (Python) untuk autentikasi JWT, parsing file KMZ/KML asinkron, dan endpoint penelusuran jalur."
+          },
+          {
+            "name": "Lapisan Data Spasial",
+            "description": "PostgreSQL + PostGIS untuk indeks spasial (indeks GIST) dan Redis untuk caching topologi."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Mesin Rendering Peta",
+          "decision": "MapLibre GL JS dibanding Leaflet",
+          "rationale": "Leaflet merender poligon dan garis menggunakan DOM/SVG/Canvas tradisional yang mengalami penurunan frame saat menggambar ribuan rute kabel fiber secara bersamaan. MapLibre GL menggunakan akselerasi WebGL GPU untuk menjaga performa 60fps.",
+          "alternativesConsidered": "Leaflet (penurunan performa >5.000 fitur), Google Maps API (biaya lisensi mahal pada skala besar)."
+        },
+        {
+          "topic": "Mesin Basis Data Spasial",
+          "decision": "PostgreSQL dengan ekstensi PostGIS dibanding GeoJSON datar",
+          "rationale": "PostGIS menyediakan operasi spasial asli di tingkat basis data (ST_Intersects, ST_DWithin, ST_Length) dan pengindeksan R-Tree via GIST, memungkinkan kueri kedekatan instan tanpa memuat seluruh dataset ke memori.",
+          "alternativesConsidered": "MongoDB Geospatial (kemampuan traversal poliline geografis kompleks terbatas), file GeoJSON statis."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Parser Geometri KMZ & Normalizer Core Optik (Python)",
+          "explanation": "Layanan parsing inti untuk mengekstrak file KML dari arsip KMZ terkompresi dan memetakan LineString ke dalam tipe kabel optik terstandarisasi sebelum disimpan ke PostGIS."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Keterlambatan rendering browser dan kebocoran memori saat memuat file ekspor KMZ berskala besar (>25MB) yang berisi ribuan titik ODP.",
+          "investigation": "Melakukan profiling memori tab Chrome DevTools dan inspeksi timing frame WebGL. Parsing XML sisi klien memblokir main thread hingga 4,5 detik per file.",
+          "rootCause": "Pemrosesan XML sinkron di browser ditambah pengiriman poligon GeoJSON mentah tanpa penyederhanaan geometri.",
+          "solution": "Memindahkan parsing KMZ ke worker asinkron FastAPI di sisi server dan menerapkan algoritma penyederhanaan Douglas-Peucker (ST_Simplify) pada basis data sesuai tingkat zoom.",
+          "validation": "Waktu muat peta awal turun dari 4,5 detik menjadi di bawah 380ms pada perangkat laptop uji."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Parser terintegrasi yang berhasil mengekstrak hierarki OLT, ODC, dan ODP dari file KMZ standar Google Earth Pro.",
+          "Rendering peta GIS yang mulus menangani ribuan titik node dan segmen kabel melalui vector tile MapLibre GL.",
+          "Skema relasional terpadu yang memisahkan entitas infrastruktur secara konsisten tanpa duplikasi data."
+        ],
+        "currentLimitations": [
+          "Kalkulasi optical link loss budget otomatis saat ini masih dalam tahap pengembangan.",
+          "Integrasi pelokalan event OTDR real-time merupakan item peta jalan masa depan dan belum terhubung ke perangkat keras."
+        ]
+      },
+      "lessonsLearned": [
+        "Pengindeksan spasial dengan PostGIS GIST sangat krusial sebelum menyimpan ribuan segmen kabel fiber.",
+        "Data KMZ lapangan sering memiliki penamaan folder yang tidak konsisten; parser toleran berbasis regex mencegah kegagalan impor."
+      ],
+      "futureRoadmap": [
+        "Aplikasi mobile PWA offline untuk teknisi lapangan saat melakukan penyambungan di area blank-spot.",
+        "Kalkulator redaman optik otomatis berbasis jarak, jumlah splice, dan rasio splitter."
+      ]
+    },
+    "plosok-wifi": {
+      "title": "PLOSOK WIFI",
+      "subtitle": "Ekosistem Manajemen Hotspot MikroTik & Infrastruktur Jaringan",
+      "category": "Jaringan / Operasional ISP / Infrastruktur",
+      "timeline": "2024 — Berkelanjutan",
+      "role": "Network Engineer & Pengembang Ekosistem",
+      "overview": "PLOSOK WIFI adalah ekosistem operasional jaringan yang dibangun langsung di atas perangkat keras MikroTik RouterOS (RB750Gr3 & RB941-2nD). Sistem ini menyederhanakan siklus hidup voucher hotspot, manajemen antrean bandwidth, segmentasi jaringan berbasis VLAN, dan telemetri kesehatan jaringan otomatis via bot Telegram.",
+      "problem": {
+        "statement": "Mengelola puluhan voucher hotspot sementara, membatasi bandwidth pengguna agar merata, dan memantau kesehatan router jarak jauh melalui Winbox manual rawan kesalahan manusia dan tidak efisien.",
+        "background": "Di lingkungan RT/RW Net maupun hotspot komunitas lokal, operator perlu menerbitkan voucher terukur, mengisolasi lalu lintas tamu dari perangkat manajemen, serta menerima peringatan instan saat uplink ISP terputus.",
+        "impact": [
+          "Pembuatan voucher manual di Winbox rentan salah konfigurasi profil batas waktu atau kecepatan.",
+          "Kurangnya isolasi trafik L2 antara pengguna hotspot publik dan antarmuka manajemen router.",
+          "Keterlambatan deteksi gangguan uplink karena pemantauan bergantung pada keluhan pengguna."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Pembuatan, aktivasi, dan pencabutan voucher hotspot otomatis via MikroTik RouterOS API.",
+          "Pembentukan trafik (Simple Queues / Queue Tree) berbasis profil paket.",
+          "Segmentasi VLAN 802.1Q yang memisahkan VLAN Manajemen, Infrastruktur, dan Hotspot.",
+          "Notifikasi webhook Telegram real-time untuk peringatan status gateway dan ringkasan pengguna aktif."
+        ],
+        "constraints": [
+          "Harus berjalan efisien pada perangkat keras MikroTik berkapasitas terbatas (seperti RB941-2nD dengan RAM 32MB).",
+          "Kompatibel penuh dengan sintaks MikroTik RouterOS v6.x dan v7.x."
+        ]
+      },
+      "architecture": {
+        "description": "Ekosistem beroperasi di atas arsitektur router-on-a-stick menggunakan MikroTik RB750Gr3 sebagai gateway inti L3/NAT dan RB941-2nD sebagai titik akses nirkabel, terhubung ke backend FastAPI melalui API RouterOS terenkripsi.",
+        "layers": [
+          {
+            "name": "Lapisan Manajemen & Antarmuka",
+            "description": "Dashboard Next.js untuk pengelolaan voucher dan integrasi webhook Telegram Bot API."
+          },
+          {
+            "name": "Lapisan Orkestrasi API",
+            "description": "Layanan backend Python FastAPI yang berkomunikasi dengan MikroTik melalui protokol RouterOS API."
+          },
+          {
+            "name": "Lapisan Perangkat Keras Jaringan",
+            "description": "MikroTik RB750Gr3 (Gateway Inti, Queue Tree, Server DHCP) dan RB941-2nD (AP Hotspot)."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Protokol Integrasi MikroTik",
+          "decision": "RouterOS API Biner dibanding Otomatisasi CLI SSH",
+          "rationale": "Scraping output teks SSH lambat dan rentan rusak saat pembaruan firmware. RouterOS API menyediakan respons terstruktur dan pemantauan event secara langsung.",
+          "alternativesConsidered": "Otomatisasi SSH (lambat, rentan error parsing), SNMP (hanya baca untuk sebagian besar konfigurasi hotspot)."
+        },
+        {
+          "topic": "Isolasi Trafik",
+          "decision": "Segmentasi VLAN 802.1Q + Aturan Filter Firewall",
+          "rationale": "Memisahkan broadcast domain manajemen (VLAN 10) dan hotspot (VLAN 30) mencegah pengguna captive portal memindai perangkat manajemen seperti antarmuka Proxmox atau Winbox.",
+          "alternativesConsidered": "Subnet datar bersama dengan pembagian IP sederhana (tidak aman terhadap spoofing L2)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Provisioning Voucher Dinamis via MikroTik RouterOS API (Python)",
+          "explanation": "Layanan Python menggunakan librouteros untuk terhubung aman ke MikroTik RB750Gr3 melalui port API guna menerbitkan akun pengguna hotspot dengan profil batas waktu."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Konsumsi CPU mencapai 100% pada MikroTik RB941-2nD saat jam sibuk dengan >25 pengguna hotspot simultan.",
+          "investigation": "Memeriksa `/tool profile` pada MikroTik dan menemukan proses `firewall` serta `queue` mendominasi waktu CPU pada prosesor single-core 650MHz.",
+          "rootCause": "Pemrosesan firewall, NAT, dan captive portal hotspot seluruhnya dijalankan di hAP lite yang spesifikasinya terbatas.",
+          "solution": "Memindahkan logika server hotspot, DHCP, NAT, dan Queue Tree ke RB750Gr3 (Dual-Core 880MHz), serta mengalihkan RB941-2nD menjadi access point bridge Layer 2 murni.",
+          "validation": "Utilisasi CPU RB941-2nD turun drastis ke 12-18% pada beban pengguna yang sama, dan latensi ping stabil di bawah 2ms."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Operasional jaringan stabil pada kombinasi perangkat keras MikroTik RB750Gr3 dan RB941-2nD.",
+          "Penerbitan voucher hotspot otomatis dan peringatan bot Telegram berjalan dengan keandalan tinggi.",
+          "Isolasi L2 penuh antara lalu lintas pengguna hotspot dan subnet manajemen infrastruktur."
+        ],
+        "currentLimitations": [
+          "Sinkronisasi terpusat multi-router saat ini masih beroperasi dalam lingkup lab tunggal.",
+          "Generator cetak voucher massal offline dijadwalkan pada rilis berikutnya."
+        ]
+      },
+      "lessonsLearned": [
+        "Menempatkan RB750Gr3 sebagai gateway pemroses utama dan RB941 sebagai bridge L2 secara drastis meningkatkan kapasitas akses nirkabel.",
+        "Selalu pisahkan jaringan manajemen dan pelanggan menggunakan VLAN sebelum mengaktifkan layanan publik."
+      ],
+      "futureRoadmap": [
+        "Manajemen armada multi-router terpusat untuk cabang wilayah yang tersebar.",
+        "Integrasi QRIS dinamis untuk pembelian voucher otomatis oleh pelanggan."
+      ]
+    },
+    "jin-ifrit": {
+      "title": "JIN IFRIT",
+      "subtitle": "Watchdog Infrastruktur Otomatis & Daemon Telemetri Homelab",
+      "category": "DevOps / Linux / Pemantauan Infrastruktur",
+      "timeline": "2024 — Berkelanjutan",
+      "role": "Linux System Administrator & Pengembang Otomatisasi",
+      "overview": "JIN IFRIT adalah daemon pemantauan dan watchdog otomatis ringan yang dirancang untuk mengawasi kesehatan node homelab termasuk hypervisor bare-metal Proxmox VE, VM Ubuntu Server, microservice Docker, dan gateway MikroTik. Sistem ini menjalankan pengecekan kesehatan terjadwal dan mengirim laporan insiden langsung ke Telegram.",
+      "problem": {
+        "statement": "Mengelola lingkungan homelab multi-node tanpa pemantauan terpadu menyebabkan terhentinya container Docker, pengisian disk ZFS, atau kegagalan VM sering tidak terdeteksi selama berhari-hari.",
+        "background": "Stack pemantauan enterprise seperti Zabbix atau Prometheus/Grafana lengkap dapat menghabiskan RAM dan sumber daya I/O yang signifikan pada node lab berkapasitas terbatas, padahal kebutuhan utamanya adalah pemeriksaan status cepat dan pemulihan otomatis ringan.",
+        "impact": [
+          "Layanan terhenti diam-diam ketika container berhenti tanpa kebijakan auto-restart.",
+          "Risiko disk penuh akibat akumulasi log sistem yang tidak terpantau.",
+          "Kesulitan memverifikasi waktu aktif router atau latensi gateway secara real-time."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Polling berkala terhadap CPU, Memori, penyimpanan rootfs, dan status layanan systemd.",
+          "Integrasi API Proxmox VE untuk memeriksa kesehatan VM dan container LXC.",
+          "Pengecekan soket Docker daemon untuk memverifikasi status kesehatan container serta memicu restart otomatis.",
+          "Webhook bot Telegram dengan kontrol frekuensi pesan (rate-limiting) agar notifikasi tidak membanjiri chat."
+        ],
+        "constraints": [
+          "Jejak memori total di bawah 50MB agar nyaman berjalan di dalam container Alpine LXC kecil.",
+          "Ketergantungan nol pada mesin basis data eksternal yang berat."
+        ]
+      },
+      "architecture": {
+        "description": "Berjalan sebagai layanan systemd di dalam container LXC Alpine Linux 3.19 (VLAN 20), memeriksa hypervisor Proxmox, VM Ubuntu, dan router MikroTik melalui ICMP, SSH, serta REST API.",
+        "layers": [
+          {
+            "name": "Lapisan Agen Watchdog",
+            "description": "Daemon Python + Bash ringan yang dieksekusi oleh timer systemd / loop asinkron."
+          },
+          {
+            "name": "Lapisan Kolektor Telemetri",
+            "description": "Proxmox API client, socket Docker SDK, dan probe ICMP/TCP ke node jaringan."
+          },
+          {
+            "name": "Lapisan Pengiriman Peringatan",
+            "description": "Dispatcher API Bot Telegram dengan cache deduplikasi lokal untuk mencegah badai peringatan."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Lingkungan Runtime",
+          "decision": "Container Alpine LXC + Python dibanding Stack Prometheus Penuh",
+          "rationale": "Alpine LXC hanya memakan <128MB RAM saat idle. Daemon Python kustom memungkinkan eksekusi aksi pemulihan otomatis (seperti menjalankan `docker restart`) secara langsung ketika ambang batas terlampaui.",
+          "alternativesConsidered": "Prometheus + Alertmanager + Grafana (kebutuhan memori tinggi untuk lab tunggal), Uptime Kuma (hanya cek konektivitas pasif)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Watchdog Kesehatan Container & Peringatan Telegram (Python)",
+          "explanation": "Skrip watchdog otomatis yang memeriksa status container Docker yang dikonfigurasi dan memicu notifikasi Telegram berstempel waktu saat terjadi kegagalan maupun pemulihan."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Notifikasi Telegram membanjiri chat dengan puluhan pesan per menit saat uplink gateway MikroTik mengalami fluktuasi (flapping).",
+          "investigation": "Memeriksa log eksekusi daemon dan menemukan bahwa setiap interval polling 15 detik memicu peringatan baru selama transisi status yang tidak stabil.",
+          "rootCause": "Kurangnya state caching dan masa tenang (cooldown hysteresis) pada logika peringatan.",
+          "solution": "Mengimplementasikan state tracking dalam memori dengan periode cooldown yang dapat dikonfigurasi (misalnya 300 detik antar peringatan berulang) dan konfirmasi multi-sampel (3 kegagalan beruntun sebelum mengirim alert).",
+          "validation": "Fluktuasi link sementara tidak lagi menghasilkan spam peringatan, sementara insiden nyata tetap dikirim dengan akurat."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Beroperasi 24/7 di dalam container Alpine LXC dengan penggunaan RAM ~38MB.",
+          "Berhasil mendeteksi dan memulihkan container Docker yang terhenti di lingkungan pengujian.",
+          "Mengirimkan peringatan insiden Telegram berformat jelas secara real-time dengan detail node dan beban kerja."
+        ],
+        "currentLimitations": [
+          "Grafik histori deret waktu (time-series) saat ini belum disimpan di basis data eksternal.",
+          "Konfigurasi ambang batas saat ini dikelola melalui file YAML/ENV, bukan UI web."
+        ]
+      },
+      "lessonsLearned": [
+        "Implementasi hysteresis dan deduplikasi sangat penting sejak hari pertama untuk mencegah kelelahan notifikasi (alert fatigue).",
+        "Container LXC di Proxmox memberikan isolasi yang hampir setara VM dengan efisiensi sumber daya maksimal untuk daemon monitoring."
+      ],
+      "futureRoadmap": [
+        "Ekspor metrik ke endpoint ringan yang kompatibel dengan Prometheus.",
+        "Pembuatan snapshot VM Proxmox otomatis sebelum menjalankan pembaruan sistem terjadwal."
+      ]
+    },
+    "netmonitor": {
+      "title": "NetMonitor",
+      "subtitle": "Pemindai Subnet Ringan & Aplikasi Penemuan Jaringan",
+      "category": "Jaringan / Python / Pembelajaran",
+      "timeline": "2024",
+      "role": "Pengembang Tunggal & Peneliti Keamanan",
+      "overview": "NetMonitor adalah proyek prototipe eksploratif yang dikembangkan langsung di dalam lingkungan Linux Android Termux. Aplikasi ini menggabungkan utilitas pemindaian socket Python, mesin penemuan jaringan Nmap, dan antarmuka Flask/React ringan untuk memeriksa host subnet aktif, port terbuka, serta mencatat perubahan status perangkat.",
+      "problem": {
+        "statement": "Saat memecahkan masalah konektivitas di lapangan hanya dengan smartphone, memindai subnet lokal dengan cepat untuk mendeteksi konflik IP atau memeriksa port layanan (SSH, HTTP, Winbox) sering kali merepotkan tanpa membawa laptop.",
+        "background": "Alat pemindai jaringan Android bawaan sering kali penuh iklan, tidak memiliki catatan riwayat pemindaian lokal, dan tidak transparan dalam menampilkan flag pemindaian.",
+        "impact": [
+          "Identifikasi perangkat aktif atau bentrok alamat IP di subnet lapangan berlangsung lambat.",
+          "Kurangnya log perubahan berbasis JSON lokal untuk mengaudit kemunculan perangkat baru."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Pemindaian rentang IP CIDR (misalnya 192.168.1.0/24) untuk mendeteksi host yang merespons.",
+          "Pemeriksaan port layanan umum (22/SSH, 53/DNS, 80/HTTP, 443/HTTPS, 8291/Winbox).",
+          "Pencatatan riwayat pemindaian berstempel waktu ke dalam penyimpanan JSON lokal.",
+          "Antarmuka web responsif yang dapat diakses dari browser mobile lokal di localhost."
+        ],
+        "constraints": [
+          "Harus berjalan tanpa akses root di dalam sandbox lingkungan Termux Android.",
+          "Ketergantungan seminimal mungkin agar instalasi via pip dan pkg berjalan cepat."
+        ]
+      },
+      "architecture": {
+        "description": "Dikembangkan dan dieksekusi langsung di Termux Android. Backend Flask Python menjalankan pemindaian ARP/TCP secara aman dalam batasan non-root dan menyajikan hasilnya ke antarmuka web React.",
+        "layers": [
+          {
+            "name": "Antarmuka Web Mobile",
+            "description": "Antarmuka pengguna React yang menampilkan host terdeteksi, status port, dan waktu respons."
+          },
+          {
+            "name": "Mesin Pemindaian Python",
+            "description": "Backend Flask dengan ThreadPoolExecutor dan Nmap untuk sweeping TCP connect secara paralel."
+          },
+          {
+            "name": "Penyimpanan Log Lokal",
+            "description": "Pencatatan JSON berbasis file untuk melacak host yang ditemukan di setiap sesi pemindaian."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Teknik Pemindaian Tanpa Akses Root",
+          "decision": "TCP Connect Scan (-sT) & Socket Probe dibanding SYN Scan (-sS)",
+          "rationale": "Perangkat Android non-root membatasi akses raw socket yang dibutuhkan oleh Nmap SYN stealth scan (-sS). Penggunaan TCP connect scan (-sT) berjalan andal dalam hak akses pengguna Termux standar.",
+          "alternativesConsidered": "Raw packet crafting Scapy (membutuhkan akses root)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Pemindai Port & Subnet Multi-Thread (Python)",
+          "explanation": "Utilitas Python ringan menggunakan `concurrent.futures.ThreadPoolExecutor` untuk memindai port target pada rentang subnet secara non-blocking."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Pemindaian subnet memakan waktu lebih dari 45 detik per blok /24 karena iterasi socket berurutan.",
+          "investigation": "Mengukur waktu eksekusi loop dan menemukan bahwa timeout socket 1 detik yang dieksekusi secara sinkron di seluruh 254 IP terakumulasi menjadi jeda panjang.",
+          "rootCause": "Pemindaian single-threaded dengan nilai timeout koneksi yang tidak dioptimalkan.",
+          "solution": "Mengimplementasikan `ThreadPoolExecutor(max_workers=50)` dengan batas timeout 0,4 detik untuk jaringan LAN lokal.",
+          "validation": "Total waktu pemindaian penuh satu subnet /24 berkurang drastis dari ~45 detik menjadi di bawah 3,5 detik di jaringan Wi-Fi."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Berjalan fungsional di dalam lingkungan Android Termux tanpa akses root.",
+          "Mampu menemukan perangkat lokal serta mengidentifikasi layanan terbuka (Winbox, HTTP, SSH) dalam hitungan detik.",
+          "Menyimpan riwayat pemindaian ke file log JSON lokal secara akurat."
+        ],
+        "currentLimitations": [
+          "Tanpa akses root, penemuan alamat MAC via tabel ARP pada perangkat Android versi terbaru dibatasi oleh kebijakan sistem operasi.",
+          "Proyek berstatus prototipe pembelajaran dan tidak ditujukan untuk audit keamanan kelas produksi."
+        ]
+      },
+      "lessonsLearned": [
+        "Pemahaman mendalam tentang perilaku non-blocking socket dan batasan hak akses jaringan di Android.",
+        "Pengaturan thread pool yang tepat mempercepat utilitas jaringan hingga lebih dari 10x lipat."
+      ],
+      "futureRoadmap": [
+        "Integrasi pencarian vendor MAC OUI secara offline.",
+        "Fitur ekspor laporan hasil pemindaian ke format CSV dan JSON."
+      ]
+    },
+    "samba-asset": {
+      "title": "SAMBA-ASSET",
+      "subtitle": "Sistem Manajemen Aset Enterprise & Pelacakan Perangkat Keras Terdistribusi",
+      "category": "Pengembangan Web / Aplikasi Enterprise / Manajemen Aset",
+      "timeline": "2024 — Berkelanjutan",
+      "role": "Full-Stack Software Engineer & Arsitek DevOps",
+      "overview": "SAMBA-ASSET adalah aplikasi manajemen aset berbasis web kelas enterprise yang dirancang untuk memantau, melacak, dan mengaudit perangkat keras jaringan serta aset TI terdistribusi di infrastruktur cabang regional bertingkat. Dibangun dengan backend Go (Golang) Gin berkinerja tinggi, frontend React 18 dan Vite 5 modern, serta PostgreSQL 16 Alpine, platform ini menerapkan hierarki organisasi 3 tingkat yang terstruktur (Cabang Regional -> Site / Mitra -> Perangkat Keras & Nomor Seri). Dikembangkan khusus untuk kebutuhan operasional lapangan, aplikasi ini menghadirkan pemindai kode QR kamera smartphone real-time (Html5-QRCode), parsing batch nomor seri, alur kerja mutasi perangkat antar-site, pencatatan audit trail delta, serta pembuatan dokumen resmi BAST (Berita Acara Serah Terima) secara otomatis.",
+      "problem": {
+        "statement": "Mengelola ribuan perangkat jaringan enterprise (router, switch, OLT, transceiver, dan server) yang tersebar di berbagai cabang regional tanpa sistem terpadu menyebabkan perpindahan perangkat tidak tercatat, nomor seri hilang, dan siklus audit berkepanjangan.",
+        "background": "Tim lapangan sebelumnya melacak peralatan telekomunikasi dan server penting menggunakan file spreadsheet yang terpisah-pisah. Praktik ini menimbulkan duplikasi data nomor seri, minimnya akuntabilitas saat transfer perangkat antar cabang, serta tidak adanya visibilitas real-time terhadap status garansi maupun operasional perangkat.",
+        "impact": [
+          "Banyak waktu terbuang saat rekonsiliasi stok peralatan manual dan serah terima inventaris cabang.",
+          "Tingginya risiko kehilangan perangkat tanpa jejak atau perpindahan aset antar-site tanpa otorisasi.",
+          "Tidak adanya rekam jejak audit (audit trail) yang menunjukkan siapa yang mengubah, memindahkan, atau menonaktifkan perangkat.",
+          "Pelaporan aset modal yang kurang akurat akibat catatan perangkat yang ganda atau tidak terlacak."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Hierarki relasional 3 tingkat: Cabang Regional -> Site / Mitra (POP Lokal / Rekanan) -> Perangkat (Aset Perangkat Keras).",
+          "Input Batch Serial Number dengan pemisahan delimiter otomatis dan penghitungan jumlah unit.",
+          "Pemindai kode QR dan barcode berbasis kamera smartphone langsung dari browser untuk audit lapangan tanpa instalasi aplikasi native.",
+          "Alur kerja mutasi perangkat antar-site dan antar-cabang lengkap dengan pelacakan lokasi asal dan tujuan.",
+          "Impor massal CSV dan Excel cerdas dengan deteksi otomatis kolom header yang fleksibel.",
+          "Pencatatan audit delta yang mencatat perubahan nilai secara presisi (Nilai Lama -> Nilai Baru).",
+          "Pembuatan dokumen cetak/PDF resmi BAST (Berita Acara Serah Terima) lengkap dengan kop dan footer perusahaan."
+        ],
+        "constraints": [
+          "Sistem harus berjalan ringan pada perangkat mobile dan koneksi bandwidth terbatas di lokasi cabang terpencil.",
+          "Jaminan nol kehilangan data (zero-data-loss) saat proses impor batch bersamaan di berbagai kantor regional."
+        ]
+      },
+      "architecture": {
+        "description": "SAMBA-ASSET menggunakan arsitektur tiga lapis terpisah berbasis container. Frontend dibangun dengan React 18, Vite, dan Tailwind CSS yang disajikan melalui Nginx. Backend menjalankan binary Go 1.22 dengan framework Gin dan ORM GORM, terhubung ke basis data PostgreSQL 16 Alpine dengan connection pooling dan migrasi skema otomatis.",
+        "layers": [
+          {
+            "name": "Lapisan Klien & Presentasi",
+            "description": "Single-Page Application (SPA) React 18 responsif dengan dukungan PWA, Tailwind CSS, ikon Lucide, dan pemindai kamera Html5-QRCode."
+          },
+          {
+            "name": "Lapisan API & Logika Bisnis",
+            "description": "REST API Go (Golang) berperforma tinggi menggunakan framework Gin, middleware autentikasi JWT, otorisasi RBAC, dan transaksi ORM GORM."
+          },
+          {
+            "name": "Lapisan Persistensi Relasional & Audit",
+            "description": "Basis data PostgreSQL 16 Alpine yang menerapkan foreign key 3 tingkat, indeks B-tree pada nomor seri, dan riwayat audit delta JSONB."
+          },
+          {
+            "name": "Lapisan Infrastruktur & Keamanan",
+            "description": "Deployment terkontainerisasi dengan Docker Compose, di depan reverse proxy Nginx dan diamankan melalui ingress Cloudflare Zero-Trust Tunnel."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Stack Teknologi Backend",
+          "decision": "Go (Golang 1.22) dengan Framework Gin dibanding Node.js / Express",
+          "rationale": "Go dikompilasi menjadi satu binary statis ringan dengan waktu eksekusi sub-milidetik dan konsumsi memori sangat kecil (~18MB per container). Gin memberikan routing HTTP super cepat dengan alokasi memori minimal, ideal untuk impor batch aset secara bersamaan.",
+          "alternativesConsidered": "Node.js/Express (overhead memori lebih tinggi), Python FastAPI (throughput mentah lebih rendah pada konkurensi berat)."
+        },
+        {
+          "topic": "Mesin Basis Data Utama",
+          "decision": "PostgreSQL 16 dengan Foreign Key Relasional dibanding MongoDB / NoSQL",
+          "rationale": "Manajemen aset enterprise menuntut integritas referensial yang ketat. Penghapusan atau pemindahan site harus menjamin tidak adanya perangkat yatim (orphaned devices). Transaksi PostgreSQL memastikan mutasi antar-site dan pencatatan log audit berhasil atau rollback secara atomik.",
+          "alternativesConsidered": "MongoDB (minim kendala referensial ketat lintas koleksi), SQLite (kurang memadai untuk akses multi-cabang bersamaan)."
+        },
+        {
+          "topic": "Strategi Audit Lapangan Mobile",
+          "decision": "Pemindai Kamera Browser Html5-QRCode dibanding Aplikasi Mobile Native",
+          "rationale": "Mengintegrasikan Html5-QRCode di dalam React PWA memungkinkan teknisi lapangan langsung memakai kamera smartphone melalui browser tanpa perlu mengunduh APK atau memelihara dua basis kode iOS dan Android terpisah.",
+          "alternativesConsidered": "Aplikasi Native React Native / Flutter (beban pemeliharaan ganda), Pemindai Barcode 2D USB Khusus (biaya tinggi untuk cabang tersebar)."
+        },
+        {
+          "topic": "Arsitektur Deployment & Ingress",
+          "decision": "Docker Compose dengan Cloudflare Zero-Trust Tunnel dibanding Port Forwarding Langsung",
+          "rationale": "Mengarahkan trafik aset internal melalui Cloudflare Zero-Trust Tunnel menghilangkan keharusan membuka port router publik, melindungi dashboard manajemen dari pemindai port otomatis dan serangan brute-force.",
+          "alternativesConsidered": "IP publik langsung dengan port forwarding Nginx (permukaan serangan luas), VPN mesh Tailscale (mewajibkan instalasi klien di setiap perangkat teknisi)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Registrasi Aset Batch Atomik & Cek Duplikasi (Go / Gin / GORM)",
+          "explanation": "Handler backend Go produksi yang memastikan keunikan nomor seri di seluruh site regional di dalam transaksi basis data GORM yang atomik. Jika ditemukan nomor seri ganda, seluruh batch akan di-rollback dengan aman."
+        },
+        {
+          "title": "Dockerfile Produksi Multi-Stage (Backend Go Gin)",
+          "explanation": "Dockerfile multi-stage yang memangkas simbol debugging (`-w -s`) dan menonaktifkan CGO, menghasilkan container Alpine yang tangguh (~18MB) dan berjalan dengan pengguna non-privileged."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Impor batch CSV secara bersamaan memicu deadlock PostgreSQL dan bentrokan duplikasi nomor seri.",
+          "investigation": "Menganalisis kueri aktif PostgreSQL selama unggahan simultan dari berbagai kantor cabang. Beberapa worker melakukan pengecekan validasi non-atomik sebelum menyisipkan data secara massal, memicu race condition.",
+          "rootCause": "Pola anti-pattern read-then-write tanpa penguncian baris atau constraint keunikan tingkat basis data.",
+          "solution": "Menambahkan unique constraint pada `serial_number`, membungkus penyisipan batch di dalam blok eksplisit `tx.Begin()` / `tx.Commit()`, dan menerapkan logika deduplikasi pada layanan ingesti Go.",
+          "validation": "Berhasil memproses uji beban simulasi impor 5.000+ nomor seri dari 10 worker cabang secara bersamaan tanpa satu pun duplikasi dan dengan integritas transaksi 100%."
+        },
+        {
+          "challenge": "Pemindai QR kamera smartphone gagal memperoleh stream video di beberapa browser mobile pada kondisi pencahayaan redup di lokasi cabang.",
+          "investigation": "Memeriksa log konsol browser mobile pada beragam perangkat Android dan iOS. Ditemukan penolakan media constraint WebRTC akibat origin non-HTTPS dan ketidakcocokan resolusi kamera.",
+          "rootCause": "Origin pengujian HTTP tidak terenkripsi memblokir API `getUserMedia()`, dan constraint resolusi 1080p yang di-hardcode gagal pada perangkat Android lama.",
+          "solution": "Mewajibkan HTTPS melalui Cloudflare Zero-Trust Tunnel, mengonfigurasi `html5-qrcode` dengan rasio aspek fleksibel (`{ ideal: 1280, min: 640 }`), serta menambahkan kontrol lampu flash (torch) dan pembalik kamera manual.",
+          "validation": "Terverifikasi inisialisasi kamera mulus dan deteksi kode QR di bawah satu detik pada Chrome Mobile, Safari iOS, dan Samsung Internet."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Hierarki pelacakan 3 tingkat yang terstruktur beroperasi di seluruh cabang regional dan lokasi mitra.",
+          "Pemindai QR kamera mobile real-time memungkinkan teknisi lapangan mengaudit perangkat dalam hitungan detik.",
+          "Ingesti batch nomor seri memangkas berjam-jam entri data manual saat penerimaan barang di gudang.",
+          "Pencatatan audit trail delta memberikan akuntabilitas operasional yang jelas untuk setiap perpindahan peralatan.",
+          "Container backend Go yang ringan mencapai waktu respons sub-milidetik dengan penggunaan CPU dan RAM minimal."
+        ],
+        "currentLimitations": [
+          "Caching PWA offline-first saat ini dalam tahap prototipe; sinkronisasi basis data masih memerlukan konektivitas jaringan aktif.",
+          "Pencetakan label barcode termal langsung (Zebra ZPL) saat ini ditangani melalui ekspor PDF manual dan belum menggunakan WebUSB/WebBluetooth native."
+        ]
+      },
+      "lessonsLearned": [
+        "Transaksi basis data atomik adalah hal mutlak saat menangani nomor seri aset fisik untuk mencegah stok fiktif.",
+        "Membangun pemindaian kamera ke dalam aplikasi web via WebRTC jauh lebih hemat biaya dan gesit dibandingkan memelihara aplikasi mobile native untuk staf lapangan.",
+        "Pemisahan tanggung jawab yang bersih antara Go Gin dan React 18 menghasilkan perangkat lunak enterprise yang mudah dipelihara dan diprediksi."
+      ],
+      "futureRoadmap": [
+        "Sinkronisasi latar belakang IndexedDB offline-first untuk audit di area terpencil tanpa sinyal seluler.",
+        "Integrasi langsung WebBluetooth untuk printer label barcode termal portabel ESC/POS dan Zebra.",
+        "Notifikasi webhook otomatis ke Discord/Telegram serta email saat aset bernilai tinggi ditandai untuk transfer antar-cabang."
+      ],
+      "screenshots": [
+        {
+          "caption": "SAMBA-ASSET — Logo Resmi Aplikasi",
+          "description": "Logo enterprise resmi untuk platform manajemen aset SAMBA-ASSET — motif lapisan bertingkat yang merepresentasikan hierarki aset 3 tingkat."
+        },
+        {
+          "caption": "SAMBA-ASSET — Ikon Aplikasi & Favicon PWA",
+          "description": "Ikon heksagonal 'S' beresolusi tinggi yang digunakan pada bilah navigasi, manifes PWA, dan tab browser."
+        },
+        {
+          "caption": "Berita Acara Serah Terima (BAST) — Dokumen Serah Terima Perangkat Resmi",
+          "description": "Dokumen BAST terverifikasi yang dibuat otomatis oleh SAMBA-ASSET saat mutasi perangkat keras antar-site. Mencakup kop perusahaan, tabel perangkat dengan nomor seri, detail pemindahan, dan blok tanda tangan resmi."
+        }
+      ]
+    },
+    "wms-pusat": {
+      "title": "WMS PUSAT",
+      "subtitle": "Arsitektur Sistem Manajemen Gudang Enterprise",
+      "category": "Aplikasi Web / Sistem Inventaris",
+      "timeline": "2024 — Tahap Perencanaan",
+      "role": "Arsitek Sistem & Perancang Produk",
+      "overview": "WMS PUSAT adalah inisiatif arsitektur yang dirancang untuk memodernisasi operasional gudang dan pelacakan inventaris. Konsep ini menggabungkan alur kerja masuk/keluar stok terstruktur, pelacakan penempatan lokasi (bin/rak), verifikasi berbasis pemindaian barcode/QR, dan kontrol akses berbasis peran (RBAC) dengan TypeScript, Next.js, dan PostgreSQL.",
+      "problem": {
+        "statement": "Operasional inventaris yang mengandalkan buku catatan fisik atau spreadsheet terfragmentasi rentan terhadap ketidaksesuaian stok, proses stock opname yang lambat, dan kurangnya akuntabilitas pergerakan barang.",
+        "background": "Di gudang distribusi perangkat keras yang menyimpan ratusan komponen jaringan dan kabel, tanpa pemindaian barcode yang terstruktur, petugas gudang kesulitan memastikan sisa stok yang akurat secara real-time.",
+        "impact": [
+          "Selisih jumlah barang saat periode rekonsiliasi stok bulanan.",
+          "Ketidakmampuan melacak staf mana yang menyetujui atau mengeluarkan barang tertentu."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Pencatatan inventaris berdasarkan SKU, kategori, dan penetapan kode lokasi bin.",
+          "Rancangan alur kerja check-in dan check-out berbasis barcode/kode QR.",
+          "Kontrol akses berbasis peran yang memisahkan kewenangan Manajer Gudang, Staf, dan Auditor."
+        ],
+        "constraints": [
+          "Harus mempertahankan transparansi penuh antara fitur yang masih berupa desain arsitektur dan modul yang sudah diimplementasikan."
+        ]
+      },
+      "architecture": {
+        "description": "Dirancang menggunakan tumpukan TypeScript full-stack: Next.js App Router di frontend, Prisma ORM untuk kueri relasional yang type-safe, dan PostgreSQL untuk penyimpanan transaksi stok yang atomik.",
+        "layers": [
+          {
+            "name": "Lapisan UI & Pemindaian",
+            "description": "Dashboard Next.js + Tailwind CSS dengan rencana antarmuka pemindai kamera WebRTC."
+          },
+          {
+            "name": "Lapisan Aplikasi & Validasi",
+            "description": "Next.js Server Actions / API Routes dengan validasi skema RBAC."
+          },
+          {
+            "name": "Lapisan Persistensi Data",
+            "description": "PostgreSQL + Prisma ORM untuk menjamin akurasi mutasi jumlah stok."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Desain ORM & Keamanan Tipe",
+          "decision": "Prisma ORM dengan PostgreSQL dibanding Kueri SQL Mentah",
+          "rationale": "Prisma menyediakan migrasi skema otomatis dan model TypeScript yang sangat terstruktur, mengurangi potensi kesalahan ketik saat menyusun transaksi perpindahan inventaris yang kompleks.",
+          "alternativesConsidered": "SQL Mentah (rawan bug runtime tanpa tipe data statis), NoSQL (tidak ideal untuk transaksi stok akuntansi)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Desain Skema Relasional Inventaris (Prisma Schema)",
+          "explanation": "Skema relasional yang memodelkan entitas produk, lokasi rak penyimpanan, pengguna RBAC, dan riwayat mutasi inventaris."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Mencegah kondisi balapan (race condition) pengurangan stok saat dua staf memindai barang keluar secara bersamaan.",
+          "investigation": "Meninjau desain pola transaksi basis data untuk skenario mutasi inventaris konkuren.",
+          "rootCause": "Operasi baca-ubah-simpan standar tanpa penguncian baris atomik dapat menyebabkan stok bernilai negatif.",
+          "solution": "Merancang blok `prisma.$transaction` menggunakan pembaruan atomik (`decrement: quantity`) beserta pengecekan kendala `quantity >= requested` di dalam transaksi.",
+          "validation": "Desain arsitektur diverifikasi terhadap spesifikasi integritas transaksi ACID PostgreSQL."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Pemodelan basis data relasional dan desain alur kerja RBAC telah selesai.",
+          "Pemisahan yang jelas antara kapabilitas terencana dan kode prototipe."
+        ],
+        "currentLimitations": [
+          "Proyek saat ini berada pada fase Perencanaan & Desain Arsitektur; aplikasi produksi penuh belum di-deploy."
+        ]
+      },
+      "lessonsLearned": [
+        "Merancang skema transaksi stok atomik sejak tahap perencanaan mencegah bug keuangan dan stok yang mahal di kemudian hari."
+      ],
+      "futureRoadmap": [
+        "Implementasi penuh modul pemindaian kamera barcode berbasis WebRTC.",
+        "Pengembangan notifikasi otomatis saat stok mencapai ambang batas minimum."
+      ]
+    }
+  },
+  "certifications": {
+    "badge": "Kredensial • Pelatihan Profesional",
+    "title": "Sertifikasi & Akreditasi",
+    "subtitle": "Sertifikasi teknis formal dan pencapaian pelatihan resmi. Sesuai standar kredibilitas rekayasa, hanya kredensial yang telah terverifikasi yang akan dipublikasikan.",
+    "noticeTitle": "Kredensial dalam Tahap Persiapan & Verifikasi",
+    "noticeDesc": "Sertifikasi resmi, akreditasi vendor, dan bukti penyelesaian pelatihan formal saat ini sedang dikompilasi dan diverifikasi terhadap lembaga penerbit resmi. Hanya kredensial terverifikasi yang akan ditampilkan.",
+    "targetsTitle": "Target Pembelajaran & Sertifikasi yang Sedang Ditempuh",
+    "expectedTracks": [
+      "Jalur Studi MikroTik Certified Network Associate (MTCNA)",
+      "Jalur Linux Professional Institute / Administrasi Sistem",
+      "Dasar-dasar Jaringan & Infrastruktur Fiber Optik"
+    ]
+  },
+  "homelab": {
+    "badge": "Laboratorium Infrastruktur Aktif • Testbed Produksi",
+    "title": "Homelab & Node Jaringan",
+    "subtitle": "Lingkungan pengujian fisik dan virtual yang menopang eksplorasi rekayasa berkelanjutan. Menghadirkan routing perangkat keras MikroTik, virtualisasi hypervisor Proxmox VE, VLAN 802.1Q terisolasi, serta microservice container Docker.",
+    "securityNotice": "Catatan Keamanan: Tampilan publik menampilkan topologi yang telah disanitasi; kredensial sensitif dan kunci privat tetap terisolasi secara ketat.",
+    "topologyHeader": "TOPOLOGI FISIK & VIRTUAL HOMELAB",
+    "activeNodes": "6 NODE AKTIF",
+    "vlanIsolation": "Isolasi VLAN: 802.1Q Aktif",
+    "subnetsLabel": "Subnet: 192.168.10.0/24 • 192.168.20.0/24 • 10.30.0.0/22",
+    "inspectorHeader": "INSPEKTOR TELEMETRI NODE",
+    "online": "ONLINE",
+    "operationalRole": "PERAN OPERASIONAL",
+    "osFirmware": "SISTEM OPERASI / FIRMWARE",
+    "hardwareAllocation": "PERANGKAT KERAS / ALOKASI SUMBER DAYA",
+    "descriptionIntegration": "DESKRIPSI & INTEGRASI",
+    "activeServices": "LAYANAN & LISTENER AKTIF",
+    "interfacesPorts": "ANTARMUKA & PEMETAAN PORT",
+    "vlanTitle": "Arsitektur Segmentasi VLAN & Alokasi Subnet",
+    "vlanDesc": "Homelab fisik memisahkan berbagai peran fungsional ke dalam broadcast domain Layer 2 tersendiri yang ditegakkan melalui tag 802.1Q pada router inti MikroTik dan hypervisor Proxmox.",
+    "colVlanId": "ID VLAN",
+    "colName": "NAMA",
+    "colSubnet": "SUBNET",
+    "colDhcp": "DHCP",
+    "colPurpose": "TUJUAN OPERASIONAL",
+    "dhcpActive": "AKTIF",
+    "dhcpStatic": "STATIS SAJA",
+    "runbooksHeader": "Runbook Operasional & Konfigurasi Standar",
+    "runbooksDesc": "Alur kerja konfigurasi utama yang digunakan di lab untuk mengatur VLAN filtering, mengaktifkan trunking bridge hypervisor, dan menjaga isolasi jaringan.",
+    "runbookPrefix": "RUNBOOK",
+    "configCommands": "perintah-konfigurasi",
+    "copy": "Salin",
+    "copied": "Disalin",
+    "verificationCheck": "Pemeriksaan Verifikasi:",
+    "nodes": {
+      "node-router-core": {
+        "role": "Gateway Inti, Firewall NAT & Inter-Routing VLAN 802.1Q",
+        "description": "Gateway edge utama yang menerminasi uplink fiber WAN, menangani source NAT masquerading, pembentukan trafik Queue Tree, dan penandaan VLAN terakselerasi perangkat keras."
+      },
+      "node-router-ap": {
+        "role": "AP Captive Portal Hotspot & Testbed Nirkabel",
+        "description": "Node pengujian nirkabel khusus yang menjalankan autentikasi voucher captive portal dengan batasan bandwidth ketat per profil klien."
+      },
+      "node-pve-host": {
+        "role": "Host Virtualisasi Bare-Metal (KVM & LXC)",
+        "description": "Server fisik yang menopang seluruh homelab tervirtualisasi. Menghubungkan NIC fisik ke software bridge (`vmbr0`, `vmbr0.10`, `vmbr0.20`) dengan snapshot otomatis ZFS."
+      },
+      "node-vm-ubuntu-infra": {
+        "role": "Host Microservice Docker & Reverse Proxy",
+        "description": "VM aplikasi inti yang menampung layanan terkontainerisasi, reverse proxy, dan instans basis data. Dikonfigurasi dengan watchdog kesehatan systemd."
+      },
+      "node-ct-telemetry": {
+        "role": "Watchdog Infrastruktur Otomatis & Jembatan Telegram",
+        "description": "Container LXC super ringan khusus yang menjalankan daemon Python JIN IFRIT. Terus-menerus memantau metrik hypervisor dan mengirimkan peringatan insiden."
+      },
+      "node-ct-dns": {
+        "role": "Resolusi Nama Domain Internal & Pemblokiran Iklan",
+        "description": "Server DNS lokal otoritatif yang menyelesaikan nama domain internal `*.lab` untuk VM dan container sambil memblokir pelacak telemetri di seluruh VLAN pelanggan."
+      }
+    },
+    "vlans": {
+      "10": "Manajemen out-of-band khusus: Web GUI Proxmox, Winbox, bastion SSH.",
+      "20": "Bridge hypervisor VM internal, microservice Docker, dan basis data.",
+      "30": "Pool pelanggan terisolasi dengan captive portal dan batas antrean per pengguna.",
+      "40": "Lingkungan pengujian sementara, packet sniffing, dan eksperimen routing."
+    },
+    "runbooks": [
+      {
+        "title": "Konfigurasi Bridge VLAN 802.1Q MikroTik",
+        "category": "Jaringan",
+        "objective": "Mengonfigurasi VLAN filtering terakselerasi perangkat keras pada antarmuka bridge.",
+        "validationCheck": "Verifikasi dengan `/interface bridge vlan print` dan periksa status tagged/untagged pada port."
+      },
+      {
+        "title": "Trunking VLAN Linux Bridge (vmbr) Proxmox",
+        "category": "Virtualisasi",
+        "objective": "Mengaktifkan kesadaran VLAN (VLAN awareness) pada bridge jaringan hypervisor Proxmox.",
+        "validationCheck": "Jalankan `ifreload -a` dan periksa `bridge vlan show dev vmbr0` untuk memastikan VID aktif."
+      },
+      {
+        "title": "Isolasi Jaringan Host Docker via Docker Compose",
+        "category": "DevOps",
+        "objective": "Memisahkan container microservice ke dalam jaringan bridge internal khusus.",
+        "validationCheck": "Jalankan `docker network inspect infra-net` untuk memverifikasi batas subnet dan IP container yang terhubung."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Transmisi Langsung • Kontak",
+    "title": "Mari Terhubung & Berkolaborasi",
+    "subtitle": "Tertarik membahas rekayasa jaringan, topologi homelab, infrastruktur ISP, atau peluang teknis? Kirimkan pesan langsung melalui formulir di bawah ini.",
+    "endpointsTitle": "Kanal Kontak Terverifikasi",
+    "endpointsDesc": "Seluruh komunikasi diteruskan langsung ke Rizky. Kanal resmi meliputi email utama dan profil teknis terverifikasi.",
+    "spamBadgeTitle": "Terlindungi dari Spam & Terverifikasi:",
+    "spamBadgeDesc": "Pesan divalidasi di sisi klien dan disanitasi sebelum pengiriman.",
+    "successTitle": "Transmisi Terkirim",
+    "successMsg": "Terima kasih {name}. Pesan Anda telah kami terima.",
+    "sendAnother": "Kirim Pesan Lainnya",
+    "nameLabel": "NAMA LENGKAP *",
+    "namePlaceholder": "mis. Alex Pratama",
+    "emailLabel": "ALAMAT EMAIL *",
+    "emailPlaceholder": "alex@network.co.id",
+    "subjectLabel": "SUBJEK *",
+    "subjectPlaceholder": "Arsitektur Jaringan / Kolaborasi",
+    "messageLabel": "ISI PESAN *",
+    "messagePlaceholder": "Jelaskan kebutuhan, ruang lingkup proyek, atau topik teknis Anda...",
+    "sending": "Mengirim Paket...",
+    "sendBtn": "Kirim Transmisi",
+    "unavailable": "Belum Tersedia",
+    "validation": {
+      "nameRequired": "Nama lengkap wajib diisi",
+      "emailRequired": "Alamat email wajib diisi",
+      "emailInvalid": "Masukkan alamat email yang valid",
+      "subjectRequired": "Subjek wajib diisi",
+      "messageRequired": "Isi pesan tidak boleh kosong",
+      "messageMinLength": "Pesan minimal terdiri dari 10 karakter"
+    }
+  },
+  "resume": {
+    "eyebrow": "CURRICULUM VITAE RESMI",
+    "title": "Profil Engineering & Resume",
+    "subtitle": "Dioptimalkan untuk cetak dan ekspor PDF hanya dengan kredensial terverifikasi.",
+    "printBtn": "Cetak / Simpan sebagai PDF",
+    "brandPrefix": "MEREK //",
+    "location": "Indonesia",
+    "portfolioLabel": "Portofolio:",
+    "summaryTitle": "Ringkasan Eksekutif",
+    "summaryText": "Saya membangun, mengelola, dan melakukan troubleshooting infrastruktur jaringan sambil mengembangkan solusi teknis serta mendalami Linux, DevOps, otomatisasi, dan rekayasa infrastruktur modern. Memiliki latar belakang langsung menangani jaringan residensial dan mitra di industri ISP, dipadukan dengan administrasi aktif perangkat keras routing MikroTik, hypervisor bare-metal Proxmox VE, dan lingkungan otomatisasi Docker.",
+    "experienceTitle": "Pengalaman Profesional • Operasional Lapangan",
+    "fieldOpsSub": "Operasional Teknis Lapangan",
+    "projectsTitle": "Proyek Engineering & Inisiatif Utama",
+    "statusPrefix": "Status:",
+    "skillsTitle": "Matriks Kompetensi Teknis",
+    "certsTitle": "Sertifikasi & Kredensial",
+    "certsNotice": "Status saat ini: Kredensial profesional dan sertifikasi vendor (jalur MTCNA & LPI) sedang dalam tahap penyusunan dan verifikasi."
+  }
+}

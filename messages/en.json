@@ -1,0 +1,1133 @@
+{
+  "metadata": {
+    "siteTitle": "MOH RIZKY NUR FADIL | Engineering Portfolio",
+    "siteDescription": "MOH RIZKY NUR FADIL (MRNF) - Network & Infrastructure Engineer | DevOps Enthusiast. Building Networks. Automating Infrastructure. Engineering Solutions.",
+    "siteName": "MRNF — Engineering Portfolio",
+    "shortBio": "I build, manage, and troubleshoot network infrastructure while developing technical solutions and exploring Linux, DevOps, automation, and modern infrastructure engineering.",
+    "pages": {
+      "about": {
+        "title": "About | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Engineering journey, TKJ vocational education, hands-on ISP field experience, and infrastructure philosophy."
+      },
+      "experience": {
+        "title": "Work Experience | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Field operations history in the ISP industry, subscriber troubleshooting, and network infrastructure diagnostics."
+      },
+      "projects": {
+        "title": "Engineering Projects | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Catalog of network infrastructure software, MikroTik ecosystems, FTTH GIS mapping, and asset management systems."
+      },
+      "skills": {
+        "title": "Technical Skills Matrix | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Core competencies in Computer Networking, MikroTik RouterOS, Linux System Administration, Proxmox VE, Docker, and DevOps."
+      },
+      "homelab": {
+        "title": "Homelab & Network Nodes | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Interactive homelab topology, 802.1Q VLAN segmentation architecture, node inspector, and operational runbooks."
+      },
+      "certifications": {
+        "title": "Certifications & Credentials | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Verified technical credentials and ongoing professional certification preparation tracks."
+      },
+      "contact": {
+        "title": "Contact | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Connect with MOH RIZKY NUR FADIL for network engineering collaborations, ISP infrastructure, or technical opportunities."
+      },
+      "resume": {
+        "title": "Curriculum Vitae & Resume | MOH RIZKY NUR FADIL (MRNF)",
+        "description": "Print-friendly engineering profile, ISP field experience, key projects, and technical competencies matrix."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "homelab": "Homelab",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "resume": "Resume",
+    "liveLab": "Live Lab",
+    "letsConnect": "Let's Connect",
+    "engineering": "Engineering",
+    "telemetryActive": "Telemetry Active",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "toggleTheme": "Toggle theme"
+  },
+  "footer": {
+    "homelabStatus": "Homelab & Routing Nodes:",
+    "online": "Online",
+    "architecture": "Architecture",
+    "technicalExploration": "Technical Exploration",
+    "proxmoxLab": "Proxmox & MikroTik Lab",
+    "networkSystems": "Network Systems",
+    "engineeringCv": "Engineering CV",
+    "credentials": "Credentials"
+  },
+  "hero": {
+    "statusText": "Infrastructure • Network Operations Active",
+    "greeting": "Hi, I'm Rizky.",
+    "roleTitle": "Network & Infrastructure Engineer",
+    "roleSubtitle": "DevOps Enthusiast",
+    "supportingText": "Building reliable networks, managing infrastructure, and developing technical solutions through continuous engineering exploration.",
+    "exploreProjects": "Explore My Projects",
+    "letsConnect": "Let's Connect",
+    "downloadCv": "Download CV",
+    "metrics": {
+      "specialization": {
+        "label": "Specialization",
+        "value": "ISP & NetOps",
+        "description": "Residential & partner network troubleshooting"
+      },
+      "homelab": {
+        "label": "Homelab",
+        "value": "Proxmox + MikroTik",
+        "description": "Virtualization, containers, and routing labs"
+      },
+      "targetFocus": {
+        "label": "Target Focus",
+        "value": "DevOps & SRE",
+        "description": "Automation, monitoring, and Linux systems"
+      }
+    },
+    "card": {
+      "verifiedIdentity": "Verified Identity",
+      "brandRole": "Network & Infrastructure",
+      "online": "ONLINE",
+      "checkingUplinks": "> checking physical uplinks...",
+      "uplink1": "✓ ether1: 1000M Full-Duplex (OK)",
+      "uplink2": "✓ vlan10: Proxmox Gateway OK",
+      "statusPrefix": "• status:",
+      "statusText": "Operational & Exploring New Engineering Frontiers",
+      "routerLabel": "ROUTER",
+      "hypervisorLabel": "HYPERVISOR",
+      "containersLabel": "CONTAINERS",
+      "allNominal": "ALL SYSTEMS NOMINAL"
+    },
+    "liveLab": "Live Engineering Laboratory",
+    "activeTelemetry": "Active Telemetry & Network Infrastructure",
+    "topology": {
+      "title": "Interactive Network Topology Lab",
+      "simulating": "Simulating Traffic...",
+      "injectBurst": "Inject Packet Burst",
+      "statusLabel": "STATUS:",
+      "nodes": {
+        "isp": { "name": "ISP Gateway", "role": "Uplink Transit" },
+        "router": { "name": "MikroTik RB750Gr3", "role": "Core Gateway & NAT" },
+        "server": { "name": "Proxmox VE Node", "role": "Hypervisor & VMs" },
+        "docker": { "name": "Docker Engine", "role": "App Microservices" },
+        "clients": { "name": "VLAN 20 Hotspot", "role": "Subscriber Pool" }
+      }
+    },
+    "terminal": {
+      "copyCommand": "Copy command",
+      "copied": "Copied"
+    }
+  },
+  "about": {
+    "badge": "Engineering Journey • Background",
+    "title": "About Rizky",
+    "subtitle": "My engineering journey started with computer networking and hands-on ISP experience. Through practical troubleshooting, independent learning, and building technical projects, I continue developing my skills in network infrastructure, Linux systems, DevOps, and automation.",
+    "educationTitle": "Foundational Education & ISP Field Experience",
+    "educationP1": "Graduating from SMK with a major in TKJ (Teknik Komputer dan Jaringan), Class of 2024, I established strong technical fundamentals in the OSI reference model, IP subnetting, switching, and routing architecture.",
+    "educationP2": "Transitioning directly into the ISP field, I worked directly with residential subscribers and partner (mitra) networks. This practical work required diagnosing physical fiber connections, testing optical levels, verifying ONU/ONT equipment, troubleshooting Wi-Fi interference, and isolating gateway routing incidents under real-time constraints.",
+    "philosophyTitle": "Engineering Philosophy & Future Direction",
+    "philosophyQuote": "\"Do not just configure—understand the packet flow. Do not just fix an outage—build observability and telemetry so it never repeats unnoticed.\"",
+    "philosophyP2": "My ongoing commitment is toward becoming a professional Network & Infrastructure Engineer / DevOps Practitioner. To achieve this, I actively run an exploratory homelab running Proxmox VE, MikroTik RouterOS, and Docker microservices while authoring software solutions like FIBERNEX and PLOSOK WIFI.",
+    "tenetsLabel": "Key Engineering Tenets",
+    "pillars": [
+      {
+        "title": "Hands-on Troubleshooting",
+        "description": "Real experience resolving residential and partner network outages, physical layer cabling, and customer router issues in production ISP environments."
+      },
+      {
+        "title": "Infrastructure & Systems",
+        "description": "Configuring MikroTik RouterOS gateways, managing Proxmox bare-metal virtualization, and deploying containerized services on Ubuntu Server."
+      },
+      {
+        "title": "DevOps & Automation",
+        "description": "Engineering Python and Bash watchdog scripts, automating Telegram alerts, and exploring CI/CD pipelines to streamline technical operations."
+      },
+      {
+        "title": "Continuous Independent Learning",
+        "description": "Building practical lab prototypes and software applications to solve real operational bottlenecks, from FTTH GIS to hotspot management."
+      }
+    ]
+  },
+  "experience": {
+    "badge": "Professional Career History",
+    "title": "Work Experience",
+    "subtitle": "Hands-on technical roles in the ISP and networking industry, focused on subscriber troubleshooting, infrastructure diagnostics, and field operations.",
+    "authenticityTitle": "Authenticity Note:",
+    "authenticityDesc": "Only verified professional employment is listed here. Independent software projects, homelab labs, and personal initiatives are categorized separately in the Projects and Homelab sections.",
+    "verifiedFieldWork": "VERIFIED FIELD WORK",
+    "fieldOperationsTag": "[ISP Field Operations]",
+    "responsibilitiesTitle": "Documented Responsibilities & Operations",
+    "technologiesTitle": "Technologies & Protocols Utilized",
+    "items": {
+      "exp-isp-field": {
+        "position": "Network & Field Operations Support",
+        "company": "ISP Partner & Residential Operations",
+        "industry": "ISP / Computer Networking",
+        "location": "Indonesia",
+        "period": "2024 — Present",
+        "responsibilities": [
+          "Diagnosed and resolved residential subscriber connectivity and Wi-Fi performance degradations.",
+          "Investigated and resolved partner/mitra network incidents and link quality issues.",
+          "Conducted on-site physical layer inspection, optical power checks, and Ethernet termination.",
+          "Configured customer-premises equipment (CPE routers, ONUs, access points) and static/DHCP IP addressing.",
+          "Collaborated with upstream network operations to isolate routing, gateway, and service access faults."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "badge": "Technical Competencies • Tooling",
+    "title": "Technical Skills Matrix",
+    "subtitle": "Core engineering disciplines grounded in practical field operations, homelab virtualization, and software tooling. Categorized without fabricated percentage bars.",
+    "allDisciplines": "All Disciplines",
+    "coreCompetencies": "core competencies",
+    "categories": {
+      "networking": {
+        "name": "Networking & ISP",
+        "tagline": "Core protocols, hardware switching, routing, and subscriber troubleshooting.",
+        "skills": {
+          "TCP/IP & OSI Model": "L2/L3 addressing, packet encapsulation, and protocol analysis.",
+          "Subnetting & IP Planning": "IPv4 VLSM, CIDR design, and subnet allocation.",
+          "Routing & Switching": "Static routing, default gateways, VLAN tagging (802.1Q), and trunking.",
+          "DHCP & DNS Services": "DHCP pools, lease reservations, and DNS server configuration.",
+          "MikroTik RouterOS": "RB750Gr3 & RB941 configuration, firewall filters, NAT, and Winbox CLI.",
+          "Hotspot & Vouchers": "Captive portal setup, user profiles, and bandwidth limitation.",
+          "Network Troubleshooting": "Link fault isolation, Wi-Fi interference diagnosis, and packet loss tracing.",
+          "FTTH Fundamentals": "GPON principles, OLT, ODC, ODP optical splitters, and drop-fiber cabling."
+        }
+      },
+      "sysadmin": {
+        "name": "System Administration",
+        "tagline": "Operating systems, virtualization, containers, and server operations.",
+        "skills": {
+          "Linux (Ubuntu Server)": "CLI operations, user permissions, systemd service management, and cron jobs.",
+          "SSH Remote Administration": "Public/private key authentication, port forwarding, and secure tunnels.",
+          "Bash Shell Scripting": "Automation scripts for backup, log rotation, and server diagnostics.",
+          "Proxmox VE Virtualization": "Bare-metal hypervisor management, KVM virtual machines, and LXC containers.",
+          "Docker Containers": "Containerized application deployment, volumes, and bridge network configuration.",
+          "System Telemetry & Health": "Process monitoring (top, htop), disk I/O, and syslog inspection."
+        }
+      },
+      "devops": {
+        "name": "DevOps & Automation",
+        "tagline": "Infrastructure automation, version control, and operational monitoring.",
+        "skills": {
+          "Docker Compose": "Multi-container orchestration, environment configuration, and service restart policies.",
+          "Git & GitHub": "Branching, commits, pull requests, and Git repository management.",
+          "CI/CD Fundamentals": "Automated linting, building, and basic pipeline workflows.",
+          "Infrastructure Monitoring": "Watchdog automation, health check scripts, and Telegram incident alerts."
+        }
+      },
+      "programming": {
+        "name": "Programming & Web",
+        "tagline": "Backend APIs, network utilities, and modern web interfaces.",
+        "skills": {
+          "Python": "Network scanners, socket programming, script automation, and API clients.",
+          "FastAPI & Flask": "RESTful web APIs, JSON serialization, and background task integration.",
+          "TypeScript / JavaScript": "Strong typing, asynchronous programming, and modern ES6+ paradigms.",
+          "React & Next.js": "Component-driven architecture, App Router, SSR, and responsive styling.",
+          "Tailwind CSS": "Utility-first design tokens, dark mode, responsive layouts, and glassmorphism."
+        }
+      },
+      "security": {
+        "name": "Network Security",
+        "tagline": "Firewalls, perimeter controls, and security hygiene.",
+        "skills": {
+          "Firewall Configuration": "Filter rules (Input/Forward/Output), drop rules, and stateful inspection.",
+          "NAT & Port Forwarding": "Source NAT (Masquerade) and Destination NAT for service publishing.",
+          "Access Control & Hardening": "Service port restriction, brute-force mitigation, and brute address lists."
+        }
+      }
+    }
+  },
+  "projects": {
+    "badge": "Technical Portfolio • Projects",
+    "title": "Engineering Projects Showcase",
+    "subtitle": "Practical network infrastructure software, MikroTik management ecosystems, and monitoring watchdogs. Distinguishing implemented systems from ongoing and planned capabilities.",
+    "filterAll": "All Projects",
+    "filterFeatured": "Featured Flagships",
+    "filterNetwork": "Networking & ISP",
+    "filterDevops": "DevOps & Telemetry",
+    "archFeatures": "Architecture & Features:",
+    "phase": "Phase:",
+    "exploreCaseStudy": "Explore Case Study",
+    "statuses": {
+      "In Development": "In Development",
+      "Ongoing Development": "Ongoing Development",
+      "Prototype / Learning": "Prototype / Learning",
+      "Planning / Development": "Planning / Development"
+    },
+    "items": {
+      "fibernex": {
+        "name": "FIBERNEX — FTTH Intelligence Platform",
+        "category": "Network Engineering / GIS / ISP Infrastructure",
+        "tagline": "Fiber-optic infrastructure mapping and GIS management for scalable ISP operations.",
+        "description": "A specialized fiber-optic network mapping system designed for national and regional ISP deployments. Provides detailed topology intelligence from central OLTs through backbone, distribution routes, joint closures, down to customer ODPs with KMZ/KML synchronization.",
+        "highlights": [
+          "National & regional scale fiber route mapping with satellite basemaps.",
+          "Integrated OLT, ODF, ODC, and ODP hierarchical structure.",
+          "Google Earth Pro / KMZ structure parsing and dashboard synchronization.",
+          "Optical tube, core, splicing, and fiber tracing visualization."
+        ]
+      },
+      "plosok-wifi": {
+        "name": "PLOSOK WIFI — Network Management Ecosystem",
+        "category": "Networking / ISP Operations / Infrastructure",
+        "tagline": "MikroTik-based hotspot voucher and infrastructure management ecosystem.",
+        "description": "A comprehensive network management platform built on real MikroTik RouterOS hardware (RB750Gr3 & RB941-2nD). Coordinates hotspot voucher generation, user queue management, multi-segment network isolation, and automated Telegram bot telemetry.",
+        "highlights": [
+          "Direct RouterOS API integration for dynamic hotspot voucher lifecycle management.",
+          "Bandwidth queue control (Simple Queues & Queue Tree) for fair bandwidth distribution.",
+          "Segmented VLAN architecture separating management, hotspot, and local infrastructure.",
+          "Automated health and billing notifications dispatched via Telegram webhook."
+        ]
+      },
+      "jin-ifrit": {
+        "name": "JIN IFRIT — Infrastructure Watchdog & Telemetry",
+        "category": "DevOps / Linux / Infrastructure Monitoring",
+        "tagline": "Automated monitoring and watchdog daemon observing homelab nodes.",
+        "description": "A telemetry and automated watchdog service built to ensure high reliability across bare-metal Proxmox VE hypervisors, Ubuntu Server VMs, Docker containers, and MikroTik gateways. Triggers proactive alerts and automatic recovery workflows on failures.",
+        "highlights": [
+          "Scheduled node polling and service liveness checks across Linux infrastructure.",
+          "Hypervisor metrics collection (CPU, Memory, Storage, VM state) via Proxmox API.",
+          "Docker container auto-restart and anomaly detection watchdog scripts.",
+          "Lightweight alerting without the overhead of heavy enterprise monitoring stacks."
+        ]
+      },
+      "netmonitor": {
+        "name": "NetMonitor — Network Discovery & Scanner",
+        "category": "Networking / Python / Learning",
+        "tagline": "Lightweight network scanner and IP discovery dashboard developed in Termux.",
+        "description": "An exploratory learning project built directly inside an Android Termux development environment. Combines Python socket scanning, Nmap network discovery, and a lightweight web UI to inspect active subnet hosts, open ports, and device statuses.",
+        "highlights": [
+          "Subnet IP sweeping and ARP table discovery.",
+          "Port scanning for common services (SSH, HTTP, DNS, Winbox).",
+          "Local JSON logging of scan history and timestamped changes.",
+          "Mobile-first development environment proof-of-concept."
+        ]
+      },
+      "samba-asset": {
+        "name": "SAMBA-ASSET — Enterprise Asset Management System",
+        "category": "Web Development / Enterprise Application / Asset Management",
+        "tagline": "Web-based asset management platform for monitoring, tracking, and auditing national network infrastructure.",
+        "description": "A full-stack enterprise web application and PWA designed to track, audit, and manage network hardware assets across multi-tier regional branches, POPs, and partner sites. Built with Go (Golang) Gin backend, React 18 Vite frontend, PostgreSQL 16, and integrated camera QR scanning.",
+        "highlights": [
+          "3-tier hierarchy: Regional Branch -> Site / Partner -> Hardware Devices & Serial Numbers.",
+          "Integrated smartphone camera QR code scanner (Html5-QRCode) for real-time field audits.",
+          "Multi-Serial Number batch parsing and automatic unit count calculation.",
+          "Smart CSV/Excel bulk import with flexible column header auto-detection.",
+          "Delta audit trail logging (Old Value -> New Value tracking) and role-based access control (RBAC)."
+        ]
+      },
+      "wms-pusat": {
+        "name": "WMS PUSAT — Warehouse Management System",
+        "category": "Web Application / Inventory Systems",
+        "tagline": "Warehouse management initiative engineered for inventory movements and tracking.",
+        "description": "An architectural initiative designed for inventory operations, stock tracking, and structured warehouse workflows with barcode/QR scanning support and role-based access control.",
+        "highlights": [
+          "Inventory tracking with SKU, category, and storage bin classification.",
+          "Barcode & QR code identification design for rapid stock check-in/out.",
+          "Role-based access permissions (Manager, Staff, Auditor)."
+        ]
+      }
+    }
+  },
+  "caseStudy": {
+    "home": "Home",
+    "projects": "Projects",
+    "backToProjects": "Back to Projects Showcase",
+    "timeline": "TIMELINE",
+    "role": "ROLE",
+    "environment": "ENVIRONMENT",
+    "integrity": "INTEGRITY",
+    "verifiedCaseStudy": "Verified Case Study",
+    "deploymentStatuses": {
+      "Private Internal Lab": "Private Internal Lab",
+      "Local Testbed": "Local Testbed",
+      "Under Active Development": "Under Active Development",
+      "Architectural Design": "Architectural Design"
+    },
+    "sec1Title": "1. Executive Overview",
+    "problemLabel": "Operational Problem & Business Context",
+    "sec2Title": "2. The Engineering Problem",
+    "directImpacts": "Direct Operational Impacts:",
+    "sec3Title": "3. Requirements & Engineering Constraints",
+    "functionalReq": "Functional Requirements",
+    "technicalConstraints": "Technical Constraints",
+    "sec4Title": "4. System Architecture",
+    "archSpecLabel": "Technical Architecture & Data Pipeline",
+    "statusVerifiedSpec": "STATUS: VERIFIED SPEC",
+    "layerPrefix": "LAYER",
+    "sec5Title": "5. Architectural & Technology Decisions",
+    "decisionDomain": "Decision Domain:",
+    "selected": "Selected:",
+    "rationale": "Rationale:",
+    "alternativesConsidered": "Alternatives Considered:",
+    "sec6Title": "6. Implementation Details & Artifact",
+    "codeArtifactLabel": "Implementation Code & Configuration Artifact",
+    "engineeringContext": "Engineering Context:",
+    "copySnippet": "Copy snippet",
+    "copied": "Copied",
+    "challengesLabel": "Engineering Challenges • Incident Diagnosis",
+    "sec7Title": "7. Troubleshooting Deep Dive",
+    "challengePrefix": "Challenge:",
+    "investigationRootCause": "INVESTIGATION & ROOT CAUSE",
+    "engineeredSolution": "ENGINEERED SOLUTION & VALIDATION",
+    "sec8Title": "8. Verified Results & Honest Limitations",
+    "verifiedOutcomes": "Verified Outcomes",
+    "knownLimitations": "Known Limitations",
+    "lessonsLearned": "Lessons Learned",
+    "futureRoadmap": "Future Development Roadmap",
+    "visualLabel": "Verified System Artifacts & Visual Presentation",
+    "visualTitle": "System Interface & Verified Visual Assets",
+    "relatedTitle": "Related Engineering Initiatives",
+    "viewCaseStudy": "View Case Study"
+  },
+  "caseStudiesData": {
+    "fibernex": {
+      "title": "FIBERNEX",
+      "subtitle": "FTTH Network Intelligence & GIS Infrastructure Platform",
+      "category": "Network Engineering / GIS / ISP Infrastructure",
+      "timeline": "2024 — Ongoing",
+      "role": "System Architect & Network Infrastructure Engineer",
+      "overview": "FIBERNEX is an enterprise-grade fiber-optic network mapping and intelligence platform engineered to eliminate operational blind spots in regional and national ISP infrastructure. It maps the full optical distribution lifecycle—from Central Office Optical Line Terminals (OLTs) and Optical Distribution Frames (ODFs), through feeder cables, Optical Distribution Cabinets (ODCs), distribution lines, joint closures, down to Optical Distribution Points (ODPs) and customer drop cables—with bidirectional KMZ/KML spatial synchronization.",
+      "problem": {
+        "statement": "Traditional ISP operations rely on fragmented, static Google Earth KMZ files, unversioned AutoCAD schematics, or manual spreadsheets. When a fiber cut or optical degradation occurs, field teams spend hours manually cross-referencing splitters and tube colors rather than tracing the exact physical break coordinates.",
+        "background": "In growing FTTH networks, hundreds of kilometers of aerial and underground cables are added monthly. Without a centralized spatial database, tracing which customer drops connect to which ODC splitter port becomes increasingly error-prone, resulting in high MTTR (Mean Time to Resolution).",
+        "impact": [
+          "Extended restoration times during cable cut incidents (3+ hours average MTTR).",
+          "Capacity planning guesswork leading to overloaded or stranded ODP ports.",
+          "Loss of institutional network knowledge when field splicing diagrams are lost."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Hierarchical topology visualization: OLT -> ODF -> Feeder -> ODC -> Distribution -> Joint Closure -> ODP.",
+          "Color-coded optical core and tube management (TIA/EIA-598 standard 12-color code).",
+          "Bidirectional Google Earth KMZ / KML parser with layer normalization.",
+          "Interactive GIS map with satellite imagery and street vectors."
+        ],
+        "constraints": [
+          "Must support offline/cached basemap capability for low-connectivity field areas.",
+          "Strict separation of implemented modules from planned analytical features."
+        ]
+      },
+      "architecture": {
+        "description": "FIBERNEX utilizes a decoupled client-server architecture. The frontend leverages MapLibre GL for GPU-accelerated spatial rendering. The backend runs FastAPI on Python with PostGIS handling geospatial computations and Redis caching hot route geometries.",
+        "layers": [
+          {
+            "name": "Presentation Layer",
+            "description": "Next.js 15 & MapLibre GL mapping interface with custom layer management and core tracing."
+          },
+          {
+            "name": "API Application Layer",
+            "description": "FastAPI (Python) handling JWT authentication, async KMZ/KML parsing, and trace path endpoints."
+          },
+          {
+            "name": "Spatial Data Layer",
+            "description": "PostgreSQL + PostGIS for spatial indexing (GIST indexes) and Redis for hot topology caching."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Map Rendering Engine",
+          "decision": "MapLibre GL JS over Leaflet",
+          "rationale": "Leaflet renders polygons and polylines using traditional DOM/SVG/Canvas which suffers frame drops when drawing thousands of concurrent fiber routes. MapLibre GL uses WebGL GPU acceleration, maintaining 60fps performance.",
+          "alternativesConsidered": "Leaflet (performance bottleneck >5,000 features), Google Maps API (high licensing cost at scale)."
+        },
+        {
+          "topic": "Spatial Database Engine",
+          "decision": "PostgreSQL with PostGIS extension over flat GeoJSON",
+          "rationale": "PostGIS enables native spatial operations at the database level (ST_Intersects, ST_DWithin, ST_Length) and R-Tree indexing via GIST, allowing instant proximity queries without loading entire datasets into memory.",
+          "alternativesConsidered": "MongoDB Geospatial (limited complex geographic polyline traversal), static GeoJSON files."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "KMZ Geometry Parser & Optical Core Normalizer (Python)",
+          "explanation": "Core parsing service to extract KML files from compressed KMZ archives and map LineStrings into standardized optical cable types before PostGIS insertion."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Browser rendering lag and memory leak when loading large KMZ exports (>25MB) containing thousands of ODP points.",
+          "investigation": "Profiled Chrome DevTools memory snapshots and inspected WebGL frame timing. Client-side XML parsing was blocking the main thread for 4.5 seconds per file.",
+          "rootCause": "Synchronous XML parsing in the browser combined with transmitting raw GeoJSON polygons without geometry simplification.",
+          "solution": "Offloaded KMZ parsing to a FastAPI server-side asynchronous worker and implemented Douglas-Peucker simplification (ST_Simplify) at the database query level based on zoom factor.",
+          "validation": "Initial map load latency dropped from 4.5 seconds to under 380ms on test laptops."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Functional parser extracting OLT, ODC, and ODP hierarchy from standard Google Earth Pro KMZ files.",
+          "Smooth GIS map rendering capable of displaying thousands of node markers and cable segments via MapLibre GL vector tiles.",
+          "Unified relational schema cleanly separating infrastructure entities without duplicated records."
+        ],
+        "currentLimitations": [
+          "Automated optical link loss budget calculator is currently under active development.",
+          "Real-time OTDR event localization integration is a future roadmap item and not yet hardware-connected."
+        ]
+      },
+      "lessonsLearned": [
+        "Spatial indexing with PostGIS GIST is critical before storing thousands of fiber cable segments.",
+        "Real-world field KMZ files often contain inconsistent folder naming; building regex-tolerant parsers avoids import failures."
+      ],
+      "futureRoadmap": [
+        "Offline mobile PWA mode for field technicians splicing in low-signal locations.",
+        "Automated optical attenuation calculator based on distance, splice count, and splitter ratios."
+      ]
+    },
+    "plosok-wifi": {
+      "title": "PLOSOK WIFI",
+      "subtitle": "MikroTik RouterOS Hotspot Management & Network Ecosystem",
+      "category": "Networking / ISP Operations / Infrastructure",
+      "timeline": "2024 — Ongoing",
+      "role": "Network Engineer & Ecosystem Developer",
+      "overview": "PLOSOK WIFI is a network operations ecosystem built directly on real MikroTik RouterOS hardware (RB750Gr3 & RB941-2nD). It streamlines hotspot voucher lifecycles, bandwidth queue management, VLAN-based network segmentation, and automated Telegram bot telemetry for network health.",
+      "problem": {
+        "statement": "Managing dozens of temporary hotspot vouchers, enforcing fair bandwidth caps, and monitoring remote router health manually via Winbox is error-prone and time-consuming.",
+        "background": "In small regional ISP / RT/RW Net and local hotspot deployments, operators need to generate metered vouchers, isolate guest traffic from management appliances, and receive instant alerts when ISP uplinks drop.",
+        "impact": [
+          "Manual voucher creation in Winbox is susceptible to misconfigured time or speed limits.",
+          "Lack of L2 traffic isolation between public hotspot users and router management interfaces.",
+          "Delayed outage detection when monitoring relies on manual customer complaints."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Automated hotspot voucher creation, activation, and revocation via MikroTik RouterOS API.",
+          "Traffic shaping (Simple Queues / Queue Tree) mapped to billing profiles.",
+          "802.1Q VLAN segmentation isolating Management, Infrastructure, and Hotspot VLANs.",
+          "Real-time Telegram webhook notifications for gateway status alerts and active user summaries."
+        ],
+        "constraints": [
+          "Must run efficiently on constrained MikroTik hardware (e.g., RB941-2nD with 32MB RAM).",
+          "Full compatibility with both MikroTik RouterOS v6.x and v7.x syntax."
+        ]
+      },
+      "architecture": {
+        "description": "The ecosystem operates on a router-on-a-stick architecture utilizing MikroTik RB750Gr3 as the core L3/NAT gateway and RB941-2nD as the wireless access point, bridged to a FastAPI backend via encrypted RouterOS API.",
+        "layers": [
+          {
+            "name": "Management & Interface Layer",
+            "description": "Next.js dashboard for voucher administration and Telegram Bot API webhook integration."
+          },
+          {
+            "name": "API Orchestration Layer",
+            "description": "Python FastAPI backend communicating with MikroTik via RouterOS API protocol."
+          },
+          {
+            "name": "Network Hardware Layer",
+            "description": "MikroTik RB750Gr3 (Core Gateway, Queue Tree, DHCP Server) and RB941-2nD (Hotspot AP)."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "MikroTik Integration Protocol",
+          "decision": "Binary RouterOS API over SSH CLI Scraping",
+          "rationale": "Parsing SSH text output is fragile and breaks across firmware updates. The RouterOS API provides structured data responses and synchronous event listening.",
+          "alternativesConsidered": "SSH Automation (slow, brittle text parsing), SNMP (read-only for most hotspot configurations)."
+        },
+        {
+          "topic": "Traffic Isolation",
+          "decision": "802.1Q VLAN Segmentation + Firewall Filter Rules",
+          "rationale": "Separating management (VLAN 10) and hotspot (VLAN 30) broadcast domains ensures captive portal users cannot scan management devices like Proxmox or Winbox interfaces.",
+          "alternativesConsidered": "Shared flat subnet with simple IP splitting (insecure against L2 spoofing)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Dynamic Voucher Provisioning via MikroTik RouterOS API (Python)",
+          "explanation": "Python service utilizing librouteros to connect securely to MikroTik RB750Gr3 via the API port to provision hotspot user accounts with time-limited profiles."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "CPU utilization spiking to 100% on MikroTik RB941-2nD during peak hours with >25 simultaneous hotspot users.",
+          "investigation": "Checked `/tool profile` on MikroTik and observed `firewall` and `queue` processes consuming nearly all CPU time on the single-core 650MHz processor.",
+          "rootCause": "Running firewall, NAT, and hotspot captive portal processing on the resource-constrained hAP lite unit.",
+          "solution": "Offloaded hotspot server logic, DHCP, NAT, and Queue Tree to the RB750Gr3 (Dual-Core 880MHz), reconfiguring the RB941-2nD strictly as a Layer 2 bridged access point.",
+          "validation": "RB941-2nD CPU utilization dropped to 12-18% under identical user load, and ping latency stabilized under 2ms."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Stable network operations on combined MikroTik RB750Gr3 and RB941-2nD hardware.",
+          "Automated hotspot voucher issuance and Telegram bot alerts functioning reliably.",
+          "Complete L2 isolation between hotspot user traffic and infrastructure management subnets."
+        ],
+        "currentLimitations": [
+          "Multi-router centralized synchronization currently operates within a single-lab scope.",
+          "Offline bulk voucher PDF printing generator is slated for the next milestone."
+        ]
+      },
+      "lessonsLearned": [
+        "Offloading heavy routing and NAT to RB750Gr3 while keeping RB941 as a pure L2 bridge dramatically improves wireless access capacity.",
+        "Always enforce VLAN separation between management and client networks before enabling public services."
+      ],
+      "futureRoadmap": [
+        "Multi-router centralized fleet management for distributed regional branches.",
+        "Dynamic QRIS payment gateway integration for automated user voucher self-checkout."
+      ]
+    },
+    "jin-ifrit": {
+      "title": "JIN IFRIT",
+      "subtitle": "Automated Infrastructure Watchdog & Homelab Telemetry Daemon",
+      "category": "DevOps / Linux / Infrastructure Monitoring",
+      "timeline": "2024 — Ongoing",
+      "role": "Linux System Administrator & Automation Developer",
+      "overview": "JIN IFRIT is a lightweight automated monitoring and watchdog daemon built to supervise the health of homelab nodes including bare-metal Proxmox VE hypervisors, Ubuntu Server VMs, Docker microservices, and MikroTik gateways. It executes scheduled health checks and dispatches incident reports directly to Telegram.",
+      "problem": {
+        "statement": "Operating a multi-node homelab environment without unified monitoring meant crashed Docker containers, filling ZFS disks, or failed VMs often went unnoticed for days.",
+        "background": "Enterprise monitoring stacks like Zabbix or full Prometheus/Grafana can consume significant RAM and I/O resources on constrained lab nodes, whereas the primary requirement was rapid status checks and lightweight auto-remediation.",
+        "impact": [
+          "Silent service downtime when containers exited without auto-restart policies.",
+          "Disk exhaustion risks from unmonitored system log accumulation.",
+          "Lack of real-time visibility into router uptime or gateway latency."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Periodic polling of CPU, Memory, rootfs storage, and systemd service states.",
+          "Proxmox VE API integration to verify VM and LXC container health.",
+          "Docker daemon socket checks to verify container health status and trigger auto-restarts.",
+          "Telegram bot webhook with rate-limiting controls to prevent alert storms."
+        ],
+        "constraints": [
+          "Total memory footprint under 50MB to run comfortably inside a small Alpine LXC container.",
+          "Zero external heavy database engine dependencies."
+        ]
+      },
+      "architecture": {
+        "description": "Runs as a systemd service inside an Alpine Linux 3.19 LXC container (VLAN 20), probing the Proxmox hypervisor, Ubuntu VM, and MikroTik router via ICMP, SSH, and REST APIs.",
+        "layers": [
+          {
+            "name": "Watchdog Agent Layer",
+            "description": "Lightweight Python + Bash daemon executed by systemd timers / async loops."
+          },
+          {
+            "name": "Telemetry Collector Layer",
+            "description": "Proxmox API client, Docker SDK socket, and ICMP/TCP probes to network nodes."
+          },
+          {
+            "name": "Alert Dispatch Layer",
+            "description": "Telegram Bot API dispatcher with local deduplication cache to avoid alert flooding."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Runtime Environment",
+          "decision": "Alpine LXC Container + Python over Full Prometheus Stack",
+          "rationale": "Alpine LXC requires <128MB RAM at idle. Writing a dedicated Python daemon allows direct execution of custom recovery actions (e.g., running `docker restart`) when thresholds fail.",
+          "alternativesConsidered": "Prometheus + Alertmanager + Grafana (high memory footprint for single lab), Uptime Kuma (passive connectivity checks only)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Container Health Watchdog & Telegram Alerting (Python)",
+          "explanation": "Automated watchdog script verifying the status of configured Docker containers and triggering timestamped Telegram alerts on failure and recovery."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Telegram notifications flooded the chat with dozens of messages per minute during a flapping MikroTik gateway uplink.",
+          "investigation": "Reviewed daemon execution logs and found that every 15-second polling interval triggered a new alert during rapid state transitions.",
+          "rootCause": "Lack of state caching and cooldown hysteresis in the alert trigger logic.",
+          "solution": "Implemented in-memory state tracking with a configurable cooldown period (e.g., 300 seconds between repeated alerts) and multi-sample confirmation (3 consecutive failures before alerting).",
+          "validation": "Transient link flaps no longer generate alert noise, while persistent outages are accurately reported."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Running 24/7 inside an Alpine LXC container consuming ~38MB RAM.",
+          "Successfully detected and recovered stalled Docker containers in test environments.",
+          "Delivers clear, formatted real-time Telegram incident alerts with node and workload metadata."
+        ],
+        "currentLimitations": [
+          "Historical time-series graphing is not yet persisted to an external database.",
+          "Threshold configurations are currently managed via YAML/ENV files rather than a web UI."
+        ]
+      },
+      "lessonsLearned": [
+        "Implementing alert hysteresis and deduplication is essential from day one to prevent alert fatigue.",
+        "LXC containers on Proxmox provide near-VM isolation with maximum resource efficiency for monitoring daemons."
+      ],
+      "futureRoadmap": [
+        "Export metrics to a lightweight Prometheus-compatible endpoint.",
+        "Automated Proxmox VM snapshots before executing scheduled system updates."
+      ]
+    },
+    "netmonitor": {
+      "title": "NetMonitor",
+      "subtitle": "Lightweight Subnet Scanner & Network Discovery Application",
+      "category": "Networking / Python / Learning",
+      "timeline": "2024",
+      "role": "Solo Developer & Security Researcher",
+      "overview": "NetMonitor is an exploratory prototype developed directly inside an Android Termux Linux environment. It combines Python socket scanning utilities, the Nmap network discovery engine, and a lightweight Flask/React interface to inspect active subnet hosts, open ports, and log device status changes.",
+      "problem": {
+        "statement": "When troubleshooting connectivity on-site with only a smartphone, quickly sweeping a local subnet to detect IP conflicts or check service ports (SSH, HTTP, Winbox) was cumbersome without carrying a laptop.",
+        "background": "Standard Android network scanner apps are often ad-supported, lack local scan history logging, and offer no transparency into underlying scan flags.",
+        "impact": [
+          "Slow identification of active devices or IP collisions on field subnets.",
+          "Lack of local JSON-based change logs to audit newly appeared devices."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "CIDR IP range sweeping (e.g., 192.168.1.0/24) to detect responsive hosts.",
+          "Port inspection for common services (22/SSH, 53/DNS, 80/HTTP, 443/HTTPS, 8291/Winbox).",
+          "Timestamped scan history persistence to local JSON storage.",
+          "Responsive web interface accessible from the local mobile browser on localhost."
+        ],
+        "constraints": [
+          "Must run without root privileges inside the Termux Android environment sandbox.",
+          "Minimal dependencies for rapid installation via pip and pkg."
+        ]
+      },
+      "architecture": {
+        "description": "Developed and executed directly on Android Termux. The Python Flask backend runs ARP/TCP discovery safely within non-root limits and serves results to a React web UI.",
+        "layers": [
+          {
+            "name": "Mobile Web Frontend",
+            "description": "React UI displaying discovered hosts, port states, and response latencies."
+          },
+          {
+            "name": "Python Scanning Engine",
+            "description": "Flask backend with ThreadPoolExecutor and Nmap for concurrent TCP connect sweeps."
+          },
+          {
+            "name": "Local Log Storage",
+            "description": "File-based JSON logging tracking discovered hosts across scan sessions."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Unprivileged Scanning Technique",
+          "decision": "TCP Connect Scan (-sT) & Socket Probes over SYN Scan (-sS)",
+          "rationale": "Non-rooted Android devices restrict raw socket access required by Nmap SYN stealth scans (-sS). Using TCP connect scans (-sT) operates reliably within standard Termux user privileges.",
+          "alternativesConsidered": "Scapy raw packet crafting (requires root privileges)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Multi-Threaded Subnet & Port Scanner (Python)",
+          "explanation": "Lightweight Python utility using `concurrent.futures.ThreadPoolExecutor` to scan target ports across a subnet range without blocking."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Subnet scans took over 45 seconds per /24 block due to sequential socket iteration.",
+          "investigation": "Timed the execution loop and observed 1-second socket timeouts executing synchronously across 254 IPs accumulating into long stalls.",
+          "rootCause": "Single-threaded scanning with unoptimized connection timeout values.",
+          "solution": "Implemented `ThreadPoolExecutor(max_workers=50)` with a 0.4-second timeout cap for local LAN networks.",
+          "validation": "Total scan time for a full /24 subnet dropped from ~45 seconds to under 3.5 seconds over Wi-Fi."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Functional execution inside Android Termux environment without root access.",
+          "Discovers local devices and identifies open services (Winbox, HTTP, SSH) within seconds.",
+          "Accurately saves scan histories to local JSON log files."
+        ],
+        "currentLimitations": [
+          "Without root access, MAC address discovery via ARP tables on modern Android versions is restricted by OS policy.",
+          "Project is an exploratory learning prototype and not intended for production security auditing."
+        ]
+      },
+      "lessonsLearned": [
+        "Deepened understanding of non-blocking socket behavior and Android network permission boundaries.",
+        "Proper thread pool sizing accelerates network utilities by over 10x."
+      ],
+      "futureRoadmap": [
+        "Offline OUI MAC vendor lookup integration.",
+        "Export scan reports to CSV and JSON formats."
+      ]
+    },
+    "samba-asset": {
+      "title": "SAMBA-ASSET",
+      "subtitle": "Enterprise Asset Management System & Distributed Hardware Tracking Platform",
+      "category": "Web Development / Enterprise Application / Asset Management",
+      "timeline": "2024 — Ongoing",
+      "role": "Full-Stack Software Engineer & DevOps Architect",
+      "overview": "SAMBA-ASSET is an enterprise-grade, web-based asset management application engineered to monitor, track, and audit distributed network hardware and IT assets across multi-tier regional infrastructure. Built with a high-concurrency Go (Golang) Gin backend, a modern React 18 and Vite 5 frontend, and PostgreSQL 16 Alpine, the platform establishes a structured 3-tier organizational hierarchy (Regional Branch / Cabang -> Site / Partner -> Hardware Devices & Serial Numbers). Developed with field operations in mind, it features real-time smartphone camera QR code scanning (Html5-QRCode), batch serial number parsing, inter-site hardware mutation workflows, delta audit trail logging, and automated BAST (Berita Acara Serah Terima) report generation.",
+      "problem": {
+        "statement": "Managing thousands of enterprise network devices (routers, switches, OLTs, transceivers, and servers) distributed across multiple regional branches without a unified system resulted in untracked hardware relocations, missing serial numbers, and prolonged audit cycles.",
+        "background": "Field teams previously tracked mission-critical telecommunication and server equipment using disconnected spreadsheet files. This practice led to duplicate serial number records, lack of accountability during hardware transfers between branch sites, and zero real-time visibility into active warranty or operational status.",
+        "impact": [
+          "Hours lost during manual equipment stock reconciliation and branch inventory handovers.",
+          "High risk of unverified hardware loss or unauthorized inter-site equipment transfers.",
+          "Absence of an immutable audit trail showing who modified, relocated, or decommissioned specific devices.",
+          "Inaccurate capital expenditure reporting due to untracked or duplicated asset records."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "3-tier relational hierarchy: Cabang (Regional Branch) -> Site / Mitra (Local POP / Partner) -> Perangkat (Hardware Assets).",
+          "Batch Serial Number ingestion with automatic delimiter parsing and quantity tallying.",
+          "In-browser smartphone camera QR code and barcode scanner for on-site field audits without native app installs.",
+          "Inter-site and inter-branch hardware mutation workflow with origin and destination tracking.",
+          "Smart CSV and Excel spreadsheet bulk import with automatic column header detection.",
+          "Immutable delta audit logging capturing exact field-level state changes (Old Value -> New Value).",
+          "Official BAST (Berita Acara Serah Terima) PDF/print document generation with company header and footer branding."
+        ],
+        "constraints": [
+          "System must support lightweight mobile devices and low-bandwidth connections at remote branch locations.",
+          "Strict zero-data-loss guarantee during concurrent batch imports across multiple regional offices."
+        ]
+      },
+      "architecture": {
+        "description": "SAMBA-ASSET utilizes a decoupled, containerized three-tier architecture. The frontend is built on React 18 with Vite and Tailwind CSS, served through Nginx. The backend runs compiled Go 1.22 with Gin and GORM, connecting to a PostgreSQL 16 Alpine database with connection pooling and automated schema migration.",
+        "layers": [
+          {
+            "name": "Client & Presentation Layer",
+            "description": "Responsive React 18 Single-Page Application (SPA) with PWA support, Tailwind CSS, Lucide icons, and Html5-QRCode camera scanner integration."
+          },
+          {
+            "name": "API & Business Logic Layer",
+            "description": "High-performance Go (Golang) REST API utilizing the Gin framework, JWT authentication middleware, RBAC authorization, and GORM ORM transactions."
+          },
+          {
+            "name": "Relational Persistence & Audit Layer",
+            "description": "PostgreSQL 16 Alpine database enforcing 3-tier foreign key constraints, B-tree indexed serial numbers, and JSONB delta change audit history."
+          },
+          {
+            "name": "Infrastructure & Security Layer",
+            "description": "Containerized deployment orchestrated via Docker Compose, fronted by Nginx reverse proxy and secured through Cloudflare Zero-Trust Tunnel ingress."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "Backend Technology Stack",
+          "decision": "Go (Golang 1.22) with Gin Framework over Node.js / Express",
+          "rationale": "Go compiles to a single, lightweight static binary with sub-millisecond execution speeds and a tiny memory footprint (~18MB container). Gin provides blazing-fast HTTP routing with zero memory allocations on hot paths, ideal for concurrent batch asset imports.",
+          "alternativesConsidered": "Node.js/Express (higher memory overhead), Python FastAPI (slower raw throughput under heavy concurrency)."
+        },
+        {
+          "topic": "Primary Database Engine",
+          "decision": "PostgreSQL 16 with Relational Foreign Keys over MongoDB / NoSQL",
+          "rationale": "Enterprise asset management mandates strict referential integrity. Deleting or transferring a site must guarantee that hardware assets cannot become orphaned. PostgreSQL transactions ensure that inter-site mutations and audit log updates succeed or fail atomically.",
+          "alternativesConsidered": "MongoDB (lacks strict cross-collection referential constraints), SQLite (insufficient for concurrent multi-branch access)."
+        },
+        {
+          "topic": "Mobile Hardware Auditing Strategy",
+          "decision": "Browser-based Html5-QRCode Camera Scanner over Native Mobile Apps",
+          "rationale": "Implementing Html5-QRCode within the React PWA enables field technicians to use their existing smartphone cameras immediately via browser without downloading APKs, managing app store approvals, or maintaining duplicate iOS/Android codebases.",
+          "alternativesConsidered": "Native React Native / Flutter App (excessive maintenance overhead for field auditing), Dedicated USB 2D Barcode Scanners (cost-prohibitive for distributed branches)."
+        },
+        {
+          "topic": "Deployment & Ingress Architecture",
+          "decision": "Docker Compose with Cloudflare Zero-Trust Tunnel over Direct Port Forwarding",
+          "rationale": "Routing internal asset traffic through a Cloudflare Zero-Trust Tunnel eliminates the requirement for open public router ports, protecting the management dashboard against automated port scanners and brute-force attacks.",
+          "alternativesConsidered": "Direct public IP with Nginx port forwarding (high attack surface), Tailscale mesh VPN (requires client daemon on every field technician device)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Atomic Batch Asset Registration & Duplicate Check (Go / Gin / GORM)",
+          "explanation": "Production Go backend handler enforcing serial number uniqueness across regional sites inside an atomic GORM database transaction. If any duplicate serial number is encountered, the entire batch rolls back cleanly."
+        },
+        {
+          "title": "Multi-Stage Production Dockerfile (Go Gin Backend)",
+          "explanation": "Multi-stage Dockerfile that strips debugging symbols (`-w -s`) and disables CGO, producing a security-hardened Alpine container (~18MB) running under an unprivileged user."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Concurrent batch CSV imports causing PostgreSQL deadlocks and duplicate serial number collisions.",
+          "investigation": "Analyzed PostgreSQL active queries during simultaneous uploads from multiple branch offices. Multiple workers attempted non-atomic validation checks before executing bulk inserts, leading to race condition conflicts.",
+          "rootCause": "Read-then-write anti-pattern without table-level row locking or database-enforced unique constraints.",
+          "solution": "Added a unique constraint on `serial_number`, wrapped batch inserts within explicit `tx.Begin()` / `tx.Commit()` blocks, and implemented upsert deduplication logic in the Go ingestion service.",
+          "validation": "Successfully processed simulated stress-test imports of 5,000+ serial numbers across 10 concurrent branch workers with zero duplicate records and 100% transaction integrity."
+        },
+        {
+          "challenge": "Smartphone camera QR scanner failing to acquire video stream across diverse mobile browsers in low-light branch sites.",
+          "investigation": "Inspected mobile browser console logs on various Android and iOS devices. Found WebRTC media device constraint rejections due to non-HTTPS origin and camera resolution mismatches.",
+          "rootCause": "Unencrypted HTTP testing origins blocked `getUserMedia()` API calls, and hardcoded 1080p resolution constraints failed on older Android branch hardware.",
+          "solution": "Enforced HTTPS via Cloudflare Zero-Trust Tunnel, configured `html5-qrcode` with flexible aspect ratios (`{ ideal: 1280, min: 640 }`), and added manual torch toggle and camera flip controls.",
+          "validation": "Verified smooth camera initialization and sub-second QR code detection across Chrome Mobile, Safari iOS, and Samsung Internet under field lighting conditions."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Structured 3-tier tracking hierarchy operational across regional branches and partner sites.",
+          "Real-time mobile camera QR scanner enables field technicians to audit devices in seconds.",
+          "Batch serial number ingestion eliminates hours of manual data entry during warehouse intake.",
+          "Immutable delta audit logging provides clear operational accountability for every equipment transfer.",
+          "Lightweight Go backend container achieves sub-millisecond response times with minimal CPU and RAM usage."
+        ],
+        "currentLimitations": [
+          "Offline-first PWA caching is currently in prototype; requires live network connectivity for database sync.",
+          "Direct thermal barcode label printing (Zebra ZPL) is currently handled via manual PDF export rather than native WebUSB/WebBluetooth."
+        ]
+      },
+      "lessonsLearned": [
+        "Atomic database transactions are non-negotiable when dealing with physical asset serial numbers to prevent phantom stock.",
+        "Building camera scanning into the web application via WebRTC is significantly more cost-effective and agile than developing native mobile apps for field staff.",
+        "Clean separation of concerns with Go Gin and React 18 results in predictable, easily maintainable enterprise software."
+      ],
+      "futureRoadmap": [
+        "Offline-first IndexedDB background synchronization for audits conducted in remote areas without cellular coverage.",
+        "Direct integration with WebBluetooth for portable ESC/POS and Zebra thermal barcode label printers.",
+        "Automated webhook notifications to Discord/Telegram and email when high-value assets are marked for inter-branch transfer."
+      ],
+      "screenshots": [
+        {
+          "caption": "SAMBA-ASSET — Official Application Logo",
+          "description": "Official enterprise logo for the SAMBA-ASSET asset management platform — stacked layer motif representing 3-tier asset hierarchy."
+        },
+        {
+          "caption": "SAMBA-ASSET — Application Icon & PWA Favicon",
+          "description": "High-resolution hexagonal 'S' icon used in the navigation bar, PWA manifest, and browser tab."
+        },
+        {
+          "caption": "Berita Acara Serah Terima (BAST) — Official Equipment Handover Document",
+          "description": "Verified BAST document automatically generated by SAMBA-ASSET upon inter-site hardware mutation. Includes company header, device table with serial numbers, transfer details, and authorized signatory block."
+        }
+      ]
+    },
+    "wms-pusat": {
+      "title": "WMS PUSAT",
+      "subtitle": "Enterprise Warehouse Management System Architecture",
+      "category": "Web Application / Inventory Systems",
+      "timeline": "2024 — Planning Stage",
+      "role": "System Architect & Product Designer",
+      "overview": "WMS PUSAT is an architectural initiative designed to modernize warehouse operations and inventory tracking. The concept pairs structured stock-in/out workflows, bin location tracking, barcode/QR scan verification, and role-based access control (RBAC) with TypeScript, Next.js, and PostgreSQL.",
+      "problem": {
+        "statement": "Inventory operations relying on paper logbooks or fragmented spreadsheets suffer from stock discrepancies, slow stock-opname cycles, and lack of item movement accountability.",
+        "background": "In hardware distribution warehouses holding hundreds of network components and cables, without structured barcode scanning, warehouse staff struggle to verify accurate real-time remaining stock.",
+        "impact": [
+          "Stock count discrepancies during monthly reconciliation periods.",
+          "Inability to track which staff member approved or dispatched specific items."
+        ]
+      },
+      "requirements": {
+        "functional": [
+          "Inventory registration by SKU, category, and bin location assignment.",
+          "Barcode/QR code-based check-in and check-out workflow design.",
+          "Role-based access controls separating Warehouse Manager, Staff, and Auditor privileges."
+        ],
+        "constraints": [
+          "Must maintain strict transparency distinguishing architectural design from deployed code."
+        ]
+      },
+      "architecture": {
+        "description": "Designed using a full-stack TypeScript stack: Next.js App Router on the frontend, Prisma ORM for type-safe relational queries, and PostgreSQL for atomic stock transaction persistence.",
+        "layers": [
+          {
+            "name": "UI & Scanning Layer",
+            "description": "Next.js + Tailwind CSS dashboard with planned WebRTC camera scanner interface."
+          },
+          {
+            "name": "Application & Validation Layer",
+            "description": "Next.js Server Actions / API Routes with RBAC schema validation."
+          },
+          {
+            "name": "Data Persistence Layer",
+            "description": "PostgreSQL + Prisma ORM ensuring atomic stock quantity mutations."
+          }
+        ]
+      },
+      "technicalDecisions": [
+        {
+          "topic": "ORM & Type Safety Design",
+          "decision": "Prisma ORM with PostgreSQL over Raw SQL Queries",
+          "rationale": "Prisma provides automated schema migrations and strictly typed TypeScript models, minimizing typographical errors when constructing complex inventory movement transactions.",
+          "alternativesConsidered": "Raw SQL (prone to runtime bugs without static types), NoSQL (unsuitable for accounting-grade stock transactions)."
+        }
+      ],
+      "codeSnippets": [
+        {
+          "title": "Inventory Relational Schema Design (Prisma Schema)",
+          "explanation": "Relational schema modeling product items, storage bin locations, RBAC users, and inventory movement history."
+        }
+      ],
+      "troubleshooting": [
+        {
+          "challenge": "Preventing stock subtraction race conditions when two staff members scan outgoing items simultaneously.",
+          "investigation": "Reviewed database transaction pattern designs for concurrent inventory mutation scenarios.",
+          "rootCause": "Standard read-modify-write operations without atomic row locking could allow negative stock states.",
+          "solution": "Designed a `prisma.$transaction` block using atomic decrements (`decrement: quantity`) paired with `quantity >= requested` constraints inside the transaction.",
+          "validation": "Architectural design verified against PostgreSQL ACID transaction integrity specs."
+        }
+      ],
+      "results": {
+        "verifiedOutcomes": [
+          "Completed relational database modeling and RBAC workflow design.",
+          "Clear separation between planned capabilities and prototype code."
+        ],
+        "currentLimitations": [
+          "Project is currently in Planning & Architectural Design phase; full production application is not yet deployed."
+        ]
+      },
+      "lessonsLearned": [
+        "Designing atomic stock transaction schemas during planning prevents costly inventory accounting bugs later."
+      ],
+      "futureRoadmap": [
+        "Full implementation of WebRTC-based barcode camera scanning module.",
+        "Automated low-stock threshold alert notifications."
+      ]
+    }
+  },
+  "certifications": {
+    "badge": "Credentials • Professional Training",
+    "title": "Certifications & Accreditations",
+    "subtitle": "Formal technical certifications and training achievements. In accordance with engineering credibility standards, only verified credentials will be published.",
+    "noticeTitle": "Credentials In Preparation & Verification",
+    "noticeDesc": "Official certifications, vendor accreditations, and formal training completions are currently being compiled and verified against official issuing authorities. Only verified credentials will be published.",
+    "targetsTitle": "Ongoing Study & Certification Targets",
+    "expectedTracks": [
+      "MikroTik Certified Network Associate (MTCNA) Study Track",
+      "Linux Professional Institute / System Administration Track",
+      "Networking & Optical Infrastructure Foundations"
+    ]
+  },
+  "homelab": {
+    "badge": "Active Infrastructure Laboratory • Production Testbed",
+    "title": "Homelab & Network Nodes",
+    "subtitle": "The physical and virtual testing environment powering continuous engineering exploration. Featuring MikroTik hardware routing, Proxmox VE hypervisor virtualization, isolated 802.1Q VLANs, and Docker container microservices.",
+    "securityNotice": "Security Notice: Public views display sanitized topologies; sensitive credentials and private keys remain strictly isolated.",
+    "topologyHeader": "HOMELAB PHYSICAL & VIRTUAL TOPOLOGY",
+    "activeNodes": "6 ACTIVE NODES",
+    "vlanIsolation": "VLAN Isolation: 802.1Q Active",
+    "subnetsLabel": "Subnets: 192.168.10.0/24 • 192.168.20.0/24 • 10.30.0.0/22",
+    "inspectorHeader": "NODE TELEMETRY INSPECTOR",
+    "online": "ONLINE",
+    "operationalRole": "OPERATIONAL ROLE",
+    "osFirmware": "OPERATING SYSTEM / FIRMWARE",
+    "hardwareAllocation": "HARDWARE / RESOURCE ALLOCATION",
+    "descriptionIntegration": "DESCRIPTION & INTEGRATION",
+    "activeServices": "ACTIVE SERVICES & LISTENERS",
+    "interfacesPorts": "INTERFACES & PORT MAPPING",
+    "vlanTitle": "VLAN Segmentation & Subnet Allocation Architecture",
+    "vlanDesc": "The physical homelab isolates different functional roles into separate Layer 2 broadcast domains enforced by 802.1Q tags on the MikroTik core router and Proxmox hypervisor.",
+    "colVlanId": "VLAN ID",
+    "colName": "NAME",
+    "colSubnet": "SUBNET",
+    "colDhcp": "DHCP",
+    "colPurpose": "OPERATIONAL PURPOSE",
+    "dhcpActive": "ACTIVE",
+    "dhcpStatic": "STATIC ONLY",
+    "runbooksHeader": "Operational Runbooks & Standard Configurations",
+    "runbooksDesc": "Key configuration workflows used in the lab to configure VLAN filtering, enable hypervisor bridge trunking, and maintain network isolation.",
+    "runbookPrefix": "RUNBOOK",
+    "configCommands": "configuration-commands",
+    "copy": "Copy",
+    "copied": "Copied",
+    "verificationCheck": "Verification Check:",
+    "nodes": {
+      "node-router-core": {
+        "role": "Core Gateway, NAT Firewall & 802.1Q VLAN Inter-Routing",
+        "description": "Primary edge gateway terminating WAN fiber uplink, handling source NAT masquerading, Queue Tree traffic shaping, and hardware-accelerated VLAN tagging."
+      },
+      "node-router-ap": {
+        "role": "Hotspot Captive Portal AP & Wireless Testbed",
+        "description": "Dedicated wireless testing node running captive portal voucher authentication with strict bandwidth limits per client profile."
+      },
+      "node-pve-host": {
+        "role": "Bare-Metal Virtualization Host (KVM & LXC)",
+        "description": "Physical server powering the entire virtualized homelab. Bridges physical NICs into software bridges (`vmbr0`, `vmbr0.10`, `vmbr0.20`) with ZFS automated snapshots."
+      },
+      "node-vm-ubuntu-infra": {
+        "role": "Docker Microservice Host & Reverse Proxy",
+        "description": "Core application VM hosting containerized services, reverse proxies, and database instances. Configured with systemd health watchdogs."
+      },
+      "node-ct-telemetry": {
+        "role": "Automated Infrastructure Watchdog & Telegram Bridge",
+        "description": "Dedicated ultra-lightweight LXC container running the JIN IFRIT Python daemon. Continuously probes hypervisor metrics and dispatches incident alerts."
+      },
+      "node-ct-dns": {
+        "role": "Internal Domain Name Resolution & Ad Blocking",
+        "description": "Authoritative local DNS server resolving `*.lab` internal domain names for VMs and containers while blocking telemetry trackers across subscriber VLANs."
+      }
+    },
+    "vlans": {
+      "10": "Dedicated out-of-band management: Proxmox Web GUI, Winbox, SSH bastion.",
+      "20": "Internal VM hypervisor bridges, Docker microservices, and databases.",
+      "30": "Isolated subscriber pool with captive portal and per-user queue limits.",
+      "40": "Ephemeral test environments, packet sniffing, and experimental routing."
+    },
+    "runbooks": [
+      {
+        "title": "MikroTik VLAN 802.1Q Bridge Configuration",
+        "category": "Networking",
+        "objective": "Configure hardware-accelerated VLAN filtering across bridge interfaces.",
+        "validationCheck": "Verify with `/interface bridge vlan print` and inspect tagged/untagged status on ports."
+      },
+      {
+        "title": "Proxmox Linux Bridge (vmbr) VLAN Trunking",
+        "category": "Virtualization",
+        "objective": "Enable VLAN awareness on Proxmox hypervisor network bridge.",
+        "validationCheck": "Execute `ifreload -a` and inspect `bridge vlan show dev vmbr0` to confirm active VIDs."
+      },
+      {
+        "title": "Docker Host Network Isolation via Docker Compose",
+        "category": "DevOps",
+        "objective": "Segregate microservice containers into dedicated internal bridge networks.",
+        "validationCheck": "Run `docker network inspect infra-net` to verify subnet boundaries and connected container IPs."
+      }
+    ]
+  },
+  "contact": {
+    "badge": "Direct Transmission • Contact",
+    "title": "Let's Connect & Collaborate",
+    "subtitle": "Interested in network engineering, homelab topologies, ISP infrastructure discussions, or technical opportunities? Send a direct transmission below.",
+    "endpointsTitle": "Verified Contact Endpoints",
+    "endpointsDesc": "All communications are routed directly to Rizky. Official channels include primary email and technical profiles.",
+    "spamBadgeTitle": "Spam Protected & Verified:",
+    "spamBadgeDesc": "Messages are validated client-side and sanitized before submission.",
+    "successTitle": "Transmission Dispatched",
+    "successMsg": "Thank you {name}. Your message has been received.",
+    "sendAnother": "Send Another Transmission",
+    "nameLabel": "YOUR NAME *",
+    "namePlaceholder": "e.g. Alex Pratama",
+    "emailLabel": "EMAIL ADDRESS *",
+    "emailPlaceholder": "alex@network.co.id",
+    "subjectLabel": "SUBJECT *",
+    "subjectPlaceholder": "Network Architecture / Collaboration",
+    "messageLabel": "MESSAGE BODY *",
+    "messagePlaceholder": "Detail your inquiry, project scope, or technical topic...",
+    "sending": "Transmitting Packet...",
+    "sendBtn": "Send Transmission",
+    "unavailable": "Unavailable",
+    "validation": {
+      "nameRequired": "Full name is required",
+      "emailRequired": "Email address is required",
+      "emailInvalid": "Enter a valid email address",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message cannot be empty",
+      "messageMinLength": "Message must be at least 10 characters"
+    }
+  },
+  "resume": {
+    "eyebrow": "OFFICIAL CURRICULUM VITAE",
+    "title": "Engineering Profile & Resume",
+    "subtitle": "Optimized for print and PDF export with verified credentials only.",
+    "printBtn": "Print / Save as PDF",
+    "brandPrefix": "BRAND //",
+    "location": "Indonesia",
+    "portfolioLabel": "Portfolio:",
+    "summaryTitle": "Executive Summary",
+    "summaryText": "I build, manage, and troubleshoot network infrastructure while developing technical solutions and exploring Linux, DevOps, automation, and modern infrastructure engineering. Hands-on background diagnosing residential and partner networks within the ISP industry, paired with active technical administration of physical MikroTik routing hardware, bare-metal Proxmox VE hypervisors, and Docker automation environments.",
+    "experienceTitle": "Professional Experience • Field Operations",
+    "fieldOpsSub": "Field Technical Operations",
+    "projectsTitle": "Key Engineering Projects & Initiatives",
+    "statusPrefix": "Status:",
+    "skillsTitle": "Technical Competencies Matrix",
+    "certsTitle": "Certifications & Credentials",
+    "certsNotice": "Current status: Professional credentials and vendor certifications (MTCNA & LPI tracks) are currently in compilation and verification."
+  }
+}
